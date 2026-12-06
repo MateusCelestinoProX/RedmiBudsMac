@@ -1,0 +1,500 @@
+{
+  "Package.swift": {
+    "mtime": 1796584054.524387,
+    "seen": 1796584103.821706,
+    "ast_hash": "311b28569e346f2caf3f34e9c9346856",
+    "semantic_hash": ""
+  },
+  "Scripts/compile_and_run.sh": {
+    "mtime": 1796579517.4027398,
+    "seen": 1796579805.756663,
+    "ast_hash": "1255b7c23a0d5d2a68d98cf516394d34",
+    "semantic_hash": ""
+  },
+  "Scripts/package_app.sh": {
+    "mtime": 1796581776.1672533,
+    "seen": 1796581833.108246,
+    "ast_hash": "d3c766b1b04d10c5ca2023bdad04766f",
+    "semantic_hash": ""
+  },
+  "Sources/RedmiBudsMac/AudioGuard.swift": {
+    "mtime": 1796587885.991293,
+    "seen": 1796588157.730421,
+    "ast_hash": "63f9729b96f8460873699ebf93078c9f",
+    "semantic_hash": ""
+  },
+  "Sources/RedmiBudsMac/BudsManager.swift": {
+    "mtime": 1796587885.9495041,
+    "seen": 1796588157.730423,
+    "ast_hash": "d1cdc927b36884dd8aa742011b4b731a",
+    "semantic_hash": ""
+  },
+  "Sources/RedmiBudsMac/ContentView.swift": {
+    "mtime": 1796592337.1133401,
+    "seen": 1796592376.8314722,
+    "ast_hash": "091882f1324723f3114c53ac2e23927c",
+    "semantic_hash": ""
+  },
+  "Sources/RedmiBudsMac/RCSPProtocol.swift": {
+    "mtime": 1796579913.5803056,
+    "seen": 1796579937.971321,
+    "ast_hash": "ca92d2c760f8a9d3a08856917da1a1cc",
+    "semantic_hash": ""
+  },
+  "Sources/RedmiBudsMac/RedmiBudsMacApp.swift": {
+    "mtime": 1796580988.8706884,
+    "seen": 1796581018.7214148,
+    "ast_hash": "63b31e3481269406a0ada2fc1389e310",
+    "semantic_hash": ""
+  },
+  "Sources/RedmiBudsMac/GlassTheme.swift": {
+    "mtime": 1796592000.068573,
+    "seen": 1796592125.957252,
+    "ast_hash": "661a4932712cee3f705e4bfedd6c9cf4",
+    "semantic_hash": ""
+  },
+  "Sources/RedmiBudsMac/ShaderBackground.swift": {
+    "mtime": 1796592056.6694725,
+    "seen": 1796592125.957262,
+    "ast_hash": "8bf66c201d30c2112e6840e7e9979d90",
+    "semantic_hash": ""
+  },
+  "Sources/RedmiBudsMac/Resources/BinauralBg/js/ogl.js": {
+    "mtime": 1796581622.8607817,
+    "seen": 1796581833.108261,
+    "ast_hash": "2053a58c70590e81b8c60af3390458db",
+    "semantic_hash": ""
+  },
+  "Sources/RedmiBudsMac/Resources/BinauralBg/js/vendor/three.min.js": {
+    "mtime": 1796581622.8631177,
+    "seen": 1796581833.108263,
+    "ast_hash": "eb8549863a97355411c3259a3f93b8e1",
+    "semantic_hash": ""
+  },
+  "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js": {
+    "mtime": 1796592081.8859725,
+    "seen": 1796592125.957261,
+    "ast_hash": "c3871759ef3b95138d6d4e54803a51ae",
+    "semantic_hash": ""
+  },
+  "Sources/RedmiBudsMac/Resources/BinauralBg/bg-engine.html": {
+    "mtime": 1796592081.9180691,
+    "seen": 1796592125.9572659,
+    "ast_hash": "49b2b343246c560823ac53fd9bf6a40c",
+    "semantic_hash": ""
+  },
+  "Sources/RedmiBudsMac/Resources/BinauralBg/backgrounds/flowers/59da96db902a205e9f90e651a4bcaa72.jpg": {
+    "mtime": 1796581622.872485,
+    "seen": 1796581833.108594,
+    "ast_hash": "e6e5c91b1b62c9d50bcdefbaf2a26bcb",
+    "semantic_hash": ""
+  },
+  "Sources/RedmiBudsMac/Resources/BinauralBg/backgrounds/flowers/797d233401eae1b36818abc988af10d4.jpg": {
+    "mtime": 1796581622.8729277,
+    "seen": 1796581833.108596,
+    "ast_hash": "f017e2620926ed884227fa62b7309e48",
+    "semantic_hash": ""
+  },
+  "Sources/RedmiBudsMac/Resources/BinauralBg/backgrounds/flowers/7f15501be01e3225966e2ab7fe1b735a.jpg": {
+    "mtime": 1796581622.8741646,
+    "seen": 1796581833.108597,
+    "ast_hash": "76d0fd60241c3ea6a5ffd03e8e1b2211",
+    "semantic_hash": ""
+  },
+  "Sources/RedmiBudsMac/Resources/BinauralBg/backgrounds/flowers/8e7943acb3073ec2e112542af9fcc2c6.jpg": {
+    "mtime": 1796581622.8733363,
+    "seen": 1796581833.108599,
+    "ast_hash": "39ba2b4e2608f5e544bb9e7e61cbe8d4",
+    "semantic_hash": ""
+  },
+  "Sources/RedmiBudsMac/Resources/BinauralBg/backgrounds/flowers/a7a3a081d906882bcf9068afc3894eee.jpg": {
+    "mtime": 1796581622.8710873,
+    "seen": 1796581833.108601,
+    "ast_hash": "5c8b31cda3fe1486923ed9e8f326225f",
+    "semantic_hash": ""
+  },
+  "Sources/RedmiBudsMac/Resources/BinauralBg/backgrounds/flowers/b268e4783280047be44e09f1fca7dec6.jpg": {
+    "mtime": 1796581622.8720906,
+    "seen": 1796581833.108602,
+    "ast_hash": "fbf03ea8d2333e6427f7f1130b998038",
+    "semantic_hash": ""
+  },
+  "Sources/RedmiBudsMac/Resources/BinauralBg/backgrounds/flowers/beb4c6ac11f067d61799142fe1a6e27d.jpg": {
+    "mtime": 1796581622.8702738,
+    "seen": 1796581833.108604,
+    "ast_hash": "09de979f22abc124ac43ce932390335e",
+    "semantic_hash": ""
+  },
+  "Sources/RedmiBudsMac/Resources/BinauralBg/backgrounds/flowers/e55174e6ec437489913f134318952c1e.jpg": {
+    "mtime": 1796581622.8715124,
+    "seen": 1796581833.108605,
+    "ast_hash": "0446a3843bd69d8331b806c272f85658",
+    "semantic_hash": ""
+  },
+  "Sources/RedmiBudsMac/Resources/BinauralBg/backgrounds/gym/012f4996731b766a5f6fce9ae5fa16a0.jpg": {
+    "mtime": 1796581622.8986528,
+    "seen": 1796581833.108607,
+    "ast_hash": "d40638047b8be6f07e57bc206746351b",
+    "semantic_hash": ""
+  },
+  "Sources/RedmiBudsMac/Resources/BinauralBg/backgrounds/gym/04747ba8c86d370f14b19aff88c73f77.jpg": {
+    "mtime": 1796581622.892878,
+    "seen": 1796581833.108608,
+    "ast_hash": "0624f7d996991632f2b437a1fc9e2117",
+    "semantic_hash": ""
+  },
+  "Sources/RedmiBudsMac/Resources/BinauralBg/backgrounds/gym/1-20260505_170907.jpg": {
+    "mtime": 1796581622.9060862,
+    "seen": 1796581833.1086102,
+    "ast_hash": "96fa771560d9dc7e85fa76fbbf866b64",
+    "semantic_hash": ""
+  },
+  "Sources/RedmiBudsMac/Resources/BinauralBg/backgrounds/gym/2-20260327_135337.jpg": {
+    "mtime": 1796581622.8971405,
+    "seen": 1796581833.108612,
+    "ast_hash": "b98a4130ea7d9b39f3848630a2d067e2",
+    "semantic_hash": ""
+  },
+  "Sources/RedmiBudsMac/Resources/BinauralBg/backgrounds/gym/3-20260313_123924.jpg": {
+    "mtime": 1796581622.8945143,
+    "seen": 1796581833.108613,
+    "ast_hash": "df3ddcf1e3170955d47825bbd11fd76e",
+    "semantic_hash": ""
+  },
+  "Sources/RedmiBudsMac/Resources/BinauralBg/backgrounds/gym/416bb19b1eefa7c850b4db3cb09bac12_copia.jpg": {
+    "mtime": 1796581622.8992617,
+    "seen": 1796581833.108615,
+    "ast_hash": "a45ef7b611a466dca3d6dfd8fbe8c3c6",
+    "semantic_hash": ""
+  },
+  "Sources/RedmiBudsMac/Resources/BinauralBg/backgrounds/gym/4567a6460e49dca509404aa4031c11d2.jpg": {
+    "mtime": 1796581622.9004953,
+    "seen": 1796581833.1086159,
+    "ast_hash": "03bf86a139a8181c371e30c493f55f7c",
+    "semantic_hash": ""
+  },
+  "Sources/RedmiBudsMac/Resources/BinauralBg/backgrounds/gym/9811449c83f06fc824d7a95f235d376e_copia.jpg": {
+    "mtime": 1796581622.899708,
+    "seen": 1796581833.108618,
+    "ast_hash": "b6aaad1e8da08169d0eb9aa850ab40d7",
+    "semantic_hash": ""
+  },
+  "Sources/RedmiBudsMac/Resources/BinauralBg/backgrounds/gym/b3668afb13ab00288ff06c9d72453d19.jpg": {
+    "mtime": 1796581622.9032862,
+    "seen": 1796581833.10862,
+    "ast_hash": "1ae4a0b1712002ffe2826c377a27107a",
+    "semantic_hash": ""
+  },
+  "Sources/RedmiBudsMac/Resources/BinauralBg/backgrounds/gym/c6081876648f7ce1a6e4734daa79e7d4.jpg": {
+    "mtime": 1796581622.9000692,
+    "seen": 1796581833.1086211,
+    "ast_hash": "685360dcaf89cd839ba5efd44a7f256c",
+    "semantic_hash": ""
+  },
+  "Sources/RedmiBudsMac/Resources/BinauralBg/backgrounds/gym/e5ef0ddde9b00540cdf18e4b226e0bee.jpg": {
+    "mtime": 1796581622.894959,
+    "seen": 1796581833.108623,
+    "ast_hash": "6ac599c5eeed073555246f67450631f1",
+    "semantic_hash": ""
+  },
+  "Sources/RedmiBudsMac/Resources/BinauralBg/backgrounds/gym/eca2c6f16007ec99ca3c5058876b2af6.jpg": {
+    "mtime": 1796581622.8932977,
+    "seen": 1796581833.108624,
+    "ast_hash": "79254e53b2931f22fac5cbf94c384b7b",
+    "semantic_hash": ""
+  },
+  "Sources/RedmiBudsMac/Resources/BinauralBg/backgrounds/gym/f4fcf6bb7808351828fbd6ed76cba496.jpg": {
+    "mtime": 1796581622.902893,
+    "seen": 1796581833.108626,
+    "ast_hash": "3ce728794e6f6344bd4c6edfdfb3495a",
+    "semantic_hash": ""
+  },
+  "Sources/RedmiBudsMac/Resources/BinauralBg/backgrounds/gym/onboarding.jpg": {
+    "mtime": 1796581622.9010556,
+    "seen": 1796581833.108628,
+    "ast_hash": "b6aaad1e8da08169d0eb9aa850ab40d7",
+    "semantic_hash": ""
+  },
+  "Sources/RedmiBudsMac/Resources/BinauralBg/backgrounds/motivation/1000427297.jpg": {
+    "mtime": 1796581622.906818,
+    "seen": 1796581833.108629,
+    "ast_hash": "84df3ec5b7c5193ae91d89b9a8277350",
+    "semantic_hash": ""
+  },
+  "Sources/RedmiBudsMac/Resources/BinauralBg/backgrounds/motivation/1000427303.jpg": {
+    "mtime": 1796581622.9159966,
+    "seen": 1796581833.1086311,
+    "ast_hash": "65b789eedeaa13f83f942bd4e79e0986",
+    "semantic_hash": ""
+  },
+  "Sources/RedmiBudsMac/Resources/BinauralBg/backgrounds/motivation/1000427312.jpg": {
+    "mtime": 1796581622.9197054,
+    "seen": 1796581833.108632,
+    "ast_hash": "bf4ece33adce8e47a7b50b813f2a5c03",
+    "semantic_hash": ""
+  },
+  "Sources/RedmiBudsMac/Resources/BinauralBg/backgrounds/motivation/img_8287.jpeg": {
+    "mtime": 1796581622.908313,
+    "seen": 1796581833.108634,
+    "ast_hash": "f1ea1aa00c2acc5bf32cf18c38eea8ba",
+    "semantic_hash": ""
+  },
+  "Sources/RedmiBudsMac/Resources/BinauralBg/backgrounds/motivation/img_9915.jpeg": {
+    "mtime": 1796581622.9187322,
+    "seen": 1796581833.108636,
+    "ast_hash": "cdf35ca8c0016064b3addc613a6178cc",
+    "semantic_hash": ""
+  },
+  "Sources/RedmiBudsMac/Resources/BinauralBg/backgrounds/motivation/projetounohome_20260613_155750_319.jpg": {
+    "mtime": 1796581622.9136147,
+    "seen": 1796581833.1086369,
+    "ast_hash": "2588bf66202ae5ef95cab8b5efd80a82",
+    "semantic_hash": ""
+  },
+  "Sources/RedmiBudsMac/Resources/BinauralBg/backgrounds/motivation/projetounohome_20260613_155802_757.jpg": {
+    "mtime": 1796581622.918191,
+    "seen": 1796581833.108639,
+    "ast_hash": "5e4fb7e592499f1fe93ec9de103022b4",
+    "semantic_hash": ""
+  },
+  "Sources/RedmiBudsMac/Resources/BinauralBg/backgrounds/motivation/projetounohome_20260613_155833_559.jpg": {
+    "mtime": 1796581622.912139,
+    "seen": 1796581833.108641,
+    "ast_hash": "ecc61b67ac5a0c8638f6d44d1f60cedd",
+    "semantic_hash": ""
+  },
+  "Sources/RedmiBudsMac/Resources/BinauralBg/backgrounds/motivation/projetounohome_20260613_155903_814.jpg": {
+    "mtime": 1796581622.9150872,
+    "seen": 1796581833.108642,
+    "ast_hash": "178e989ba65268d3624f9e3c1df696ad",
+    "semantic_hash": ""
+  },
+  "Sources/RedmiBudsMac/Resources/BinauralBg/backgrounds/motivation/projetounohome_20260613_171838_541.jpg": {
+    "mtime": 1796581622.9089358,
+    "seen": 1796581833.108644,
+    "ast_hash": "df0b0ab78c57d82ee1bb381ce2f59cd9",
+    "semantic_hash": ""
+  },
+  "Sources/RedmiBudsMac/Resources/BinauralBg/backgrounds/motivation/vaideuno_20260613_155457_985.jpg": {
+    "mtime": 1796581622.917555,
+    "seen": 1796581833.1086452,
+    "ast_hash": "1b8b968b01de4e92fdf03f693fbc89e2",
+    "semantic_hash": ""
+  },
+  "Sources/RedmiBudsMac/Resources/BinauralBg/backgrounds/motivation/vaideuno_20260613_155513_639.jpg": {
+    "mtime": 1796581622.9129953,
+    "seen": 1796581833.1086469,
+    "ast_hash": "c27a8fe28564de5103e3b6f44adef6af",
+    "semantic_hash": ""
+  },
+  "Sources/RedmiBudsMac/Resources/BinauralBg/backgrounds/motivation/vaideuno_20260613_170029_918.jpg": {
+    "mtime": 1796581622.9076197,
+    "seen": 1796581833.1086478,
+    "ast_hash": "69c43cd0f6bcdd9315c74deb29a8dd70",
+    "semantic_hash": ""
+  },
+  "Sources/RedmiBudsMac/Resources/BinauralBg/backgrounds/motivation/vaideuno_20260613_171916_766.jpg": {
+    "mtime": 1796581622.9108448,
+    "seen": 1796581833.10865,
+    "ast_hash": "ee97e12b79e0163e1bd98b8725857994",
+    "semantic_hash": ""
+  },
+  "Sources/RedmiBudsMac/Resources/BinauralBg/backgrounds/motivation/welitonofc001-20260222-0004.jpg": {
+    "mtime": 1796581622.9167874,
+    "seen": 1796581833.108652,
+    "ast_hash": "6d328ce372d6f71c93272c0081664d95",
+    "semantic_hash": ""
+  },
+  "Sources/RedmiBudsMac/Resources/BinauralBg/backgrounds/motivation/welitonofc001-20260222-0049.jpg": {
+    "mtime": 1796581622.914284,
+    "seen": 1796581833.108653,
+    "ast_hash": "425702a19d57543edae2342f2510a532",
+    "semantic_hash": ""
+  },
+  "Sources/RedmiBudsMac/Resources/BinauralBg/backgrounds/motivation/welitonofc001-20260222-0097.jpg": {
+    "mtime": 1796581622.9115453,
+    "seen": 1796581833.1086552,
+    "ast_hash": "00a63d7c22a95beeab46f0500aa8f35a",
+    "semantic_hash": ""
+  },
+  "Sources/RedmiBudsMac/Resources/BinauralBg/backgrounds/red/08c3aa3a5c3631b23cec57233f5c365c.jpg": {
+    "mtime": 1796581622.879661,
+    "seen": 1796581833.108657,
+    "ast_hash": "1e3360d2cf823b8cbd3b217081fac6fd",
+    "semantic_hash": ""
+  },
+  "Sources/RedmiBudsMac/Resources/BinauralBg/backgrounds/red/465148a473500d0bf6c3b9c83b98ec92.jpg": {
+    "mtime": 1796581622.8786771,
+    "seen": 1796581833.1086578,
+    "ast_hash": "05c32b5510d4122e214bc50a7eabd9cc",
+    "semantic_hash": ""
+  },
+  "Sources/RedmiBudsMac/Resources/BinauralBg/backgrounds/red/6c5d14bcb2f0390ee694119aa6704655.jpg": {
+    "mtime": 1796581622.8792973,
+    "seen": 1796581833.10866,
+    "ast_hash": "52fbc61e377f3421a9af05970858f411",
+    "semantic_hash": ""
+  },
+  "Sources/RedmiBudsMac/Resources/BinauralBg/backgrounds/red/7361af8ac2d01d02c9752f89b3365d47.jpg": {
+    "mtime": 1796581622.8778646,
+    "seen": 1796581833.108661,
+    "ast_hash": "7fa0fb106a303a6842a06522173c5c93",
+    "semantic_hash": ""
+  },
+  "Sources/RedmiBudsMac/Resources/BinauralBg/backgrounds/red/963a4bd9af77842586e2b4cdd53eb931.jpg": {
+    "mtime": 1796581622.8768797,
+    "seen": 1796581833.108663,
+    "ast_hash": "c902b4ab13059e0770c276fbf0b81b74",
+    "semantic_hash": ""
+  },
+  "Sources/RedmiBudsMac/Resources/BinauralBg/backgrounds/red/f8247f7bffb7269d9e3b2310844b330d.jpg": {
+    "mtime": 1796581622.875161,
+    "seen": 1796581833.108664,
+    "ast_hash": "78148ccada0ab5cb7f46fbb600dbdb1c",
+    "semantic_hash": ""
+  },
+  "Sources/RedmiBudsMac/Resources/BinauralBg/backgrounds/red/fb71f9cd02c7e3f7e41589d90f6fdaa8.jpg": {
+    "mtime": 1796581622.8802438,
+    "seen": 1796581833.1086662,
+    "ast_hash": "710a5eaaf2e02e7568e4ab0f8b08f9ad",
+    "semantic_hash": ""
+  },
+  "Sources/RedmiBudsMac/Resources/BinauralBg/backgrounds/soft/05f22143098023a6978520a73a77637e.jpg": {
+    "mtime": 1796581622.8898106,
+    "seen": 1796581833.1086679,
+    "ast_hash": "53c2406238633fa74047f1d0169c61bb",
+    "semantic_hash": ""
+  },
+  "Sources/RedmiBudsMac/Resources/BinauralBg/backgrounds/soft/142622f0d35efbffebc9b8a7995168dd.jpg": {
+    "mtime": 1796581622.8909202,
+    "seen": 1796581833.108669,
+    "ast_hash": "0fd7d9ca27885a138251f2f7ff2d71b8",
+    "semantic_hash": ""
+  },
+  "Sources/RedmiBudsMac/Resources/BinauralBg/backgrounds/soft/37c572ab0404204cb6f367c2a9f78a54.jpg": {
+    "mtime": 1796581622.8869011,
+    "seen": 1796581833.108671,
+    "ast_hash": "2141d077c4dda47066f387cd9d37b0e7",
+    "semantic_hash": ""
+  },
+  "Sources/RedmiBudsMac/Resources/BinauralBg/backgrounds/soft/3e3b1728d96b733b8f3bbf418021dd42.jpg": {
+    "mtime": 1796581622.884184,
+    "seen": 1796581833.108673,
+    "ast_hash": "6ec63469b230ff49e98f96c1c5433422",
+    "semantic_hash": ""
+  },
+  "Sources/RedmiBudsMac/Resources/BinauralBg/backgrounds/soft/69b55c9be40f117fd5f076d27334d2cf.jpg": {
+    "mtime": 1796581622.8845758,
+    "seen": 1796581833.108674,
+    "ast_hash": "1b2bedba9fca41b82423194016e2032c",
+    "semantic_hash": ""
+  },
+  "Sources/RedmiBudsMac/Resources/BinauralBg/backgrounds/soft/6e86f5937cb8ef54593b94952a59d5a1.jpg": {
+    "mtime": 1796581622.8837764,
+    "seen": 1796581833.1086762,
+    "ast_hash": "c71f794c7ba11c65b2cb89904d8fb9d6",
+    "semantic_hash": ""
+  },
+  "Sources/RedmiBudsMac/Resources/BinauralBg/backgrounds/soft/71acf6cb2cad2c986df87d817a06c33b.jpg": {
+    "mtime": 1796581622.8829618,
+    "seen": 1796581833.1086771,
+    "ast_hash": "506e8643706a8d5645167957ac4036d3",
+    "semantic_hash": ""
+  },
+  "Sources/RedmiBudsMac/Resources/BinauralBg/backgrounds/soft/72859fb9ef398cd2a69777dc26d7d1d2.jpg": {
+    "mtime": 1796581622.8865294,
+    "seen": 1796581833.1086788,
+    "ast_hash": "99c95432f9e534118023fb08b3a289f2",
+    "semantic_hash": ""
+  },
+  "Sources/RedmiBudsMac/Resources/BinauralBg/backgrounds/soft/73ba35d0e4557dacaeb9ffaab42cd635.jpg": {
+    "mtime": 1796581622.8873122,
+    "seen": 1796581833.108681,
+    "ast_hash": "c379bceb360c63832ee63b6fd4233ae9",
+    "semantic_hash": ""
+  },
+  "Sources/RedmiBudsMac/Resources/BinauralBg/backgrounds/soft/747c0ca848cc44632e4c94436348fe07.jpg": {
+    "mtime": 1796581622.8880706,
+    "seen": 1796581833.108682,
+    "ast_hash": "0dfc169b770f264ec764b5077b1a122f",
+    "semantic_hash": ""
+  },
+  "Sources/RedmiBudsMac/Resources/BinauralBg/backgrounds/soft/7b78f45b8a8f62b1cb9c7477d0b83f63.jpg": {
+    "mtime": 1796581622.886094,
+    "seen": 1796581833.108684,
+    "ast_hash": "8544d787586e7c2d5bd57a336547ebf4",
+    "semantic_hash": ""
+  },
+  "Sources/RedmiBudsMac/Resources/BinauralBg/backgrounds/soft/800c456fafbe63fae067663194fe47e9.jpg": {
+    "mtime": 1796581622.8876562,
+    "seen": 1796581833.108685,
+    "ast_hash": "9d00e84e0cefa39f5da7321637d5e575",
+    "semantic_hash": ""
+  },
+  "Sources/RedmiBudsMac/Resources/BinauralBg/backgrounds/soft/8f432d4e77f909f3abccb186f47ffff3.jpg": {
+    "mtime": 1796581622.8884566,
+    "seen": 1796581833.1086872,
+    "ast_hash": "a463a5680213c777ec803cf1855d2434",
+    "semantic_hash": ""
+  },
+  "Sources/RedmiBudsMac/Resources/BinauralBg/backgrounds/soft/b1cd9d06a79b40e08ff9b945cd051aab.jpg": {
+    "mtime": 1796581622.885353,
+    "seen": 1796581833.1086888,
+    "ast_hash": "1bb8594f27ff27c20f9e00b06357aa73",
+    "semantic_hash": ""
+  },
+  "Sources/RedmiBudsMac/Resources/BinauralBg/backgrounds/soft/b26f28a14964906204ec288ddf524432.jpg": {
+    "mtime": 1796581622.8849895,
+    "seen": 1796581833.108691,
+    "ast_hash": "cd908cf348c32672cdd7d3f689a855a2",
+    "semantic_hash": ""
+  },
+  "Sources/RedmiBudsMac/Resources/BinauralBg/backgrounds/soft/bbf00645951aa952366c3a446a07c990.jpg": {
+    "mtime": 1796581622.8902395,
+    "seen": 1796581833.108692,
+    "ast_hash": "c323e62726ec2a5a5c12b12d723ab191",
+    "semantic_hash": ""
+  },
+  "Sources/RedmiBudsMac/Resources/BinauralBg/backgrounds/soft/c4058aae27b4310eb2c979cf9f6a817d.jpg": {
+    "mtime": 1796581622.8833647,
+    "seen": 1796581833.108694,
+    "ast_hash": "38327046c79955967a19cd1ac1077a61",
+    "semantic_hash": ""
+  },
+  "Sources/RedmiBudsMac/Resources/BinauralBg/backgrounds/soft/e82d7e3487abb787a3398210d02801c8.jpg": {
+    "mtime": 1796581622.8921812,
+    "seen": 1796581833.108695,
+    "ast_hash": "ba1883b512750be212c7527a0c491653",
+    "semantic_hash": ""
+  },
+  "Sources/RedmiBudsMac/Resources/BinauralBg/backgrounds/soft/f24ac251210bc82b90f9c33ce2438194.jpg": {
+    "mtime": 1796581622.888904,
+    "seen": 1796581833.1086972,
+    "ast_hash": "799f13979544abeb36bdd801be7b7ce5",
+    "semantic_hash": ""
+  },
+  "Sources/RedmiBudsMac/Resources/BinauralBg/backgrounds/soft/f9f930471adfb299ae9ad2f9b319421b.jpg": {
+    "mtime": 1796581622.8857298,
+    "seen": 1796581833.1086988,
+    "ast_hash": "89ffd169d25f1b8f707b476ca1082c9d",
+    "semantic_hash": ""
+  },
+  "README.md": {
+    "mtime": 1796583754.8099165,
+    "seen": 1796583781.655906,
+    "ast_hash": "3ae7fc142d4f07bb592081609b9babf2",
+    "semantic_hash": ""
+  },
+  "docs/ARCHITECTURE_AND_PROTOCOL.md": {
+    "mtime": 1796588151.9436772,
+    "seen": 1796588157.730439,
+    "ast_hash": "f08f0da788b660ebe44dee1c50cba426",
+    "semantic_hash": ""
+  },
+  "docs/INTERFACE_GUIDE.md": {
+    "mtime": 1796588151.8855689,
+    "seen": 1796588157.73044,
+    "ast_hash": "a5f22cc692080653b3af790aafe1ad85",
+    "semantic_hash": ""
+  }
+}
