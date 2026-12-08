@@ -23,6 +23,9 @@ enum AudioGuard {
     @discardableResult
     static func lockBuiltInMicrophone() -> Bool {
         let currentId = currentDefaultInputId()
+        if let currentId, isBuiltInDevice(currentId) {
+            return true
+        }
         var propSize: UInt32 = 0
         var addr = AudioObjectPropertyAddress(
             mSelector: kAudioHardwarePropertyDevices,

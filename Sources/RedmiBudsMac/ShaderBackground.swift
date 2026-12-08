@@ -338,7 +338,7 @@ struct ShaderBackgroundView: NSViewRepresentable {
         private var isLoaded = false
         private var isEngineReady = false
         private var mouseMonitor: Any?
-        private var occlusionObserver: NSObjectProtocol?
+        private var lifecycleObservers: [NSObjectProtocol] = []
         private var lastMouseForward: CFTimeInterval = 0
         private var lastPointerX: CGFloat = -1
         private var lastPointerY: CGFloat = -1
@@ -355,17 +355,28 @@ struct ShaderBackgroundView: NSViewRepresentable {
                 return event
             }
 
-            occlusionObserver = NotificationCenter.default.addObserver(
-                forName: NSWindow.didChangeOcclusionStateNotification,
-                object: nil,
-                queue: .main
-            ) { [weak self] note in
-                guard let self,
-                      let win = note.object as? NSWindow,
-                      win === self.webView?.window else { return }
-                let visible = win.occlusionState.contains(.visible)
-                self.webView?.evaluateJavaScript("window.RedmiBgEngine?.setPaused(\(visible ? "false" : "true"));", completionHandler: nil)
+            let nc = NotificationCenter.default
+            let names: [Notification.Name] = [
+                NSWindow.didChangeOcclusionStateNotification,
+                NSWindow.didMiniaturizeNotification,
+                NSWindow.didDeminiaturizeNotification,
+                NSApplication.didHideNotification,
+                NSApplication.didUnhideNotification
+            ]
+            lifecycleObservers = names.map { name in
+                nc.addObserver(forName: name, object: nil, queue: .main) { [weak self] _ in
+                    Task { @MainActor [weak self] in
+                        self?.syncWebGLPauseState()
+                    }
+                }
             }
+        }
+
+        @MainActor
+        private func syncWebGLPauseState() {
+            guard let win = webView?.window else { return }
+            let visible = !NSApp.isHidden && win.occlusionState.contains(.visible) && !win.isMiniaturized
+            webView?.evaluateJavaScript("window.RedmiBgEngine?.setPaused(\(visible ? "false" : "true"));", completionHandler: nil)
         }
 
         func teardown(webView: WKWebView) {
@@ -373,10 +384,11 @@ struct ShaderBackgroundView: NSViewRepresentable {
                 NSEvent.removeMonitor(mouseMonitor)
                 self.mouseMonitor = nil
             }
-            if let occlusionObserver {
-                NotificationCenter.default.removeObserver(occlusionObserver)
-                self.occlusionObserver = nil
+            let nc = NotificationCenter.default
+            for obs in lifecycleObservers {
+                nc.removeObserver(obs)
             }
+            lifecycleObservers.removeAll()
             webView.configuration.userContentController.removeScriptMessageHandler(forName: "bgStatus")
             webView.evaluateJavaScript("window.stopWebGLBackground?.();", completionHandler: nil)
         }
@@ -444,12 +456,16 @@ struct ShaderBackgroundView: NSViewRepresentable {
             webView.evaluateJavaScript(js, completionHandler: nil)
         }
 
+        @MainActor
         private func forwardMouseEvent(_ event: NSEvent) {
-            guard isLoaded,
+            guard NSApp.isActive,
+                  !NSApp.isHidden,
+                  isLoaded,
                   isEngineReady,
                   let webView,
                   let win = webView.window,
                   win.isVisible,
+                  !win.isMiniaturized,
                   win.occlusionState.contains(.visible),
                   event.window === win else { return }
             let now = CACurrentMediaTime()

@@ -43,6 +43,8 @@ final class BudsManager: NSObject, ObservableObject, IOBluetoothRFCOMMChannelDel
     private let btQueue = DispatchQueue(label: "com.mateus.RedmiBudsMac.bluetooth", qos: .userInitiated)
     private var counter: UInt8 = 0x10
     private var pollTimer: Timer?
+    private var isPollingPaused = false
+    private var isLowPowerPolling = false
 
     private let fd2dUUID = IOBluetoothSDPUUID(bytes: [
         0x00, 0x00, 0xFD, 0x2D, 0x00, 0x00, 0x10, 0x00,
@@ -212,7 +214,30 @@ final class BudsManager: NSObject, ObservableObject, IOBluetoothRFCOMMChannelDel
         }
     }
 
+    func setPowerMode(paused: Bool, lowPower: Bool) {
+        if paused {
+            guard !isPollingPaused else { return }
+            isPollingPaused = true
+            pollTimer?.invalidate()
+            pollTimer = nil
+            return
+        }
+
+        let wasPaused = isPollingPaused
+        let powerChanged = (isLowPowerPolling != lowPower)
+        isPollingPaused = false
+        isLowPowerPolling = lowPower
+
+        if wasPaused || powerChanged {
+            startPolling()
+            if wasPaused && isConnected {
+                sendTargetInfo()
+            }
+        }
+    }
+
     private func startPollingIfNeeded() {
+        guard !isPollingPaused else { return }
         if pollTimer == nil || !(pollTimer?.isValid ?? false) {
             startPolling()
         }
@@ -220,9 +245,14 @@ final class BudsManager: NSObject, ObservableObject, IOBluetoothRFCOMMChannelDel
 
     private func startPolling() {
         pollTimer?.invalidate()
-        pollTimer = Timer.scheduledTimer(withTimeInterval: 20, repeats: true) { [weak self] _ in
+        guard !isPollingPaused else {
+            pollTimer = nil
+            return
+        }
+        let interval: TimeInterval = isLowPowerPolling ? 60 : 20
+        let timer = Timer.scheduledTimer(withTimeInterval: interval, repeats: true) { [weak self] _ in
             Task { @MainActor [weak self] in
-                guard let self else { return }
+                guard let self, !self.isPollingPaused else { return }
                 if self.protectHdAudio {
                     AudioGuard.lockBuiltInMicrophone()
                     self.refreshInputMicName()
@@ -232,6 +262,8 @@ final class BudsManager: NSObject, ObservableObject, IOBluetoothRFCOMMChannelDel
                 }
             }
         }
+        timer.tolerance = isLowPowerPolling ? 15 : 5
+        pollTimer = timer
     }
 
     private func nextCounter() -> UInt8 {
