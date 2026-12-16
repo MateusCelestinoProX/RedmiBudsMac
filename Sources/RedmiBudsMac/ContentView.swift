@@ -33,6 +33,8 @@ struct ContentView: View {
     @State private var activeBgCategoryTab: BinauralBgCategory = .shaders
     @State private var bgSearchQuery: String = ""
 
+    private let shaderRotationTimer = Timer.publish(every: 10, on: .main, in: .common).autoconnect()
+
     private var activeBackgroundItem: BinauralBackgroundItem {
         BinauralBackgroundCatalog.item(for: backgroundId)
     }
@@ -57,7 +59,10 @@ struct ContentView: View {
         .preferredColorScheme(.dark)
         .frame(minWidth: 820, minHeight: 640)
         .onAppear {
-            activeBgCategoryTab = activeBackgroundItem.category
+            randomizeShader()
+        }
+        .onReceive(shaderRotationTimer) { _ in
+            randomizeShader()
         }
     }
 
@@ -94,6 +99,15 @@ struct ContentView: View {
             .padding(4)
         }
         .scrollIndicators(.hidden)
+    }
+
+    private func randomizeShader() {
+        let shaders = BinauralBackgroundCatalog.items(in: .shaders)
+        let candidates = shaders.filter { $0.id != backgroundId }
+        guard let pick = (candidates.isEmpty ? shaders : candidates).randomElement() else { return }
+        backgroundId = pick.id
+        activeBgCategoryTab = .shaders
+        cycleTrigger += 1
     }
 
     private func randomizeBackground() {
@@ -214,15 +228,17 @@ private struct HeaderCardView: View {
             Spacer()
 
             HStack(spacing: 8) {
-                Button {
-                    manager.refreshAll()
-                } label: {
-                    Label(manager.isConnected ? "Sincronizar" : "Conectar", systemImage: "arrow.clockwise")
-                        .padding(.horizontal, 6)
+                if !manager.isConnected {
+                    Button {
+                        manager.connectAndSync()
+                    } label: {
+                        Label("Conectar", systemImage: "arrow.clockwise")
+                            .padding(.horizontal, 6)
+                    }
+                    .buttonStyle(.borderedProminent)
+                    .tint(BinauralPalette.accentRed)
+                    .disabled(manager.isConnecting)
                 }
-                .buttonStyle(.borderedProminent)
-                .tint(BinauralPalette.accentRed)
-                .disabled(manager.isConnecting)
 
                 if manager.isConnected {
                     Button("Desconectar") {

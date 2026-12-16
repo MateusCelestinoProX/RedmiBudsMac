@@ -145,9 +145,6 @@ struct RedmiBudsMacApp: App {
                     NSApp.activate(ignoringOtherApps: true)
                     openWindow(id: "main")
                 }
-                Button("Sincronizar") {
-                    manager.refreshAll()
-                }
                 Button("Sair") {
                     NSApp.terminate(nil)
                 }

@@ -114,7 +114,7 @@ final class BudsManager: NSObject, ObservableObject, IOBluetoothRFCOMMChannelDel
         pendingChannel = nil
         rfcommChannel?.close()
         rfcommChannel = nil
-        device?.closeConnection()
+        device = nil
         isConnecting = false
         isConnected = false
         statusText = "Desconectado"
@@ -224,15 +224,11 @@ final class BudsManager: NSObject, ObservableObject, IOBluetoothRFCOMMChannelDel
         }
 
         let wasPaused = isPollingPaused
-        let powerChanged = (isLowPowerPolling != lowPower)
         isPollingPaused = false
         isLowPowerPolling = lowPower
-
-        if wasPaused || powerChanged {
-            startPolling()
-            if wasPaused && isConnected {
-                sendTargetInfo()
-            }
+        startPollingIfNeeded()
+        if wasPaused && isConnected {
+            refreshAll()
         }
     }
 
@@ -249,20 +245,18 @@ final class BudsManager: NSObject, ObservableObject, IOBluetoothRFCOMMChannelDel
             pollTimer = nil
             return
         }
-        let interval: TimeInterval = isLowPowerPolling ? 60 : 20
-        let timer = Timer.scheduledTimer(withTimeInterval: interval, repeats: true) { [weak self] _ in
+        let timer = Timer.scheduledTimer(withTimeInterval: 5, repeats: true) { [weak self] _ in
             Task { @MainActor [weak self] in
                 guard let self, !self.isPollingPaused else { return }
-                if self.protectHdAudio {
+                if self.isConnected {
+                    self.refreshAll()
+                } else if self.protectHdAudio {
                     AudioGuard.lockBuiltInMicrophone()
                     self.refreshInputMicName()
                 }
-                if self.isConnected {
-                    self.sendTargetInfo()
-                }
             }
         }
-        timer.tolerance = isLowPowerPolling ? 15 : 5
+        timer.tolerance = 0.5
         pollTimer = timer
     }
 
