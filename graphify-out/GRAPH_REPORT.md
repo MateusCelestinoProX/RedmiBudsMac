@@ -1,16 +1,16 @@
-# Graph Report - RedmiBudsMac  (2026-12-16)
+# Graph Report - RedmiBudsMac  (2026-12-17)
 
 ## Corpus Check
-- 16 files · ~635,936 words
+- 16 files · ~636,405 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
-- 2539 nodes · 5846 edges · 118 communities (72 shown, 43 thin omitted)
+- 2543 nodes · 5888 edges · 113 communities (67 shown, 42 thin omitted)
 - Extraction: 94% EXTRACTED · 6% INFERRED · 0% AMBIGUOUS · INFERRED: 351 edges (avg confidence: 0.85)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `f075528e`
+- Built from commit: `471c8e3d`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -20,7 +20,7 @@
 - View
 - EqPreset
 - Coordinator
-- mr
+- mc
 - Lt
 - .lockBuiltInMicrophone
 - package_app.sh
@@ -30,32 +30,32 @@
 - Xe
 - ar
 - three.min.js
-- .intersectMeshes
+- ke
 - constructor
 - yt
-- e
-- us
+- i
+- kl
 - ya
 - gt
-- copy
-- rh
-- .fromArray
+- .constructor
+- LiquidGlassCardModifier
+- la
 - .copy
-- .applyMatrix4
+- .handleIncomingData
 - String
-- .normalize
+- Ne
 - sn
 - .toJSON
 - ml
-- ct
+- bt
 - _
 - ec
-- .multiplyScalar
+- .subVectors
 - .sendReadConfig
-- pi
+- update
 - webgl-backgrounds.js
 - bl
-- .getCamera
+- .updateProjectionMatrix
 - ol
 - .constructor
 - pt
@@ -64,64 +64,58 @@
 - .update
 - ls
 - se
-- mi
-- _allocateTargets
+- us
+- Wn
 - fo
 - wo
 - .x
 - vt
 - tn
-- .fromJSON
+- .fromArray
 - nl
 - zl
 - UInt8
-- bt
+- GestureType
 - gr
 - Ce
 - Kn
-- qc
+- ia
 - Na
-- AtmosphereSectionView
-- RCSPProtocol.swift
+- ShaderBackground.swift
 - At
 - .getRenderList
 - U
 - fl
-- BinauralSchemeHandler
+- .multiplyScalar
+- .makeRotationFromQuaternion
 - q
 - ws
-- .dot
-- parse
+- ss
+- vl
 - St
-- Ll
+- Et
 - sr
-- updateMatrixWorld
+- copy
 - Zc
 - qo
-- qh
+- zo
 - W
-- Rl
+- dn
 - bind
 - K
 - ge
 - ic
-- ms
 - parseObject
 - Lc
 - rc
-- load
+- e
 - cn
-- un
-- .lookAt
 - xc
-- Do
-- RedmiBudsMacApp
 - tn
 - ks
 - .hitTest
 - jt
 - jc
-- .subVectors
 - V
 - it
 - .z
@@ -158,31 +152,31 @@
 ## Import Cycles
 - None detected.
 
-## Communities (118 total, 43 thin omitted)
+## Communities (113 total, 42 thin omitted)
 
 ### Community 0 - "BudsManager"
-Cohesion: 0.19
-Nodes (10): IOBluetoothDevice, IOBluetoothRFCOMMChannel, IOBluetoothRFCOMMChannelDelegate, IOReturn, ObservableObject, BudsManager, .protectHdAudio, Int (+2 more)
+Cohesion: 0.23
+Nodes (8): IOBluetoothDevice, IOBluetoothRFCOMMChannel, IOBluetoothRFCOMMChannelDelegate, IOReturn, ObservableObject, BudsManager, .protectHdAudio, Timer
 
 ### Community 1 - "GestureAction"
 Cohesion: 0.18
 Nodes (11): GestureAction, gameMode, .id, nextTrack, playPause, previousTrack, .title, unassigned (+3 more)
 
 ### Community 2 - "View"
-Cohesion: 0.10
-Nodes (32): Content, .body, AtmosphereItemCard, .body, BatteryCard, .body, .detailView, EqSectionView (+24 more)
+Cohesion: 0.12
+Nodes (31): ClosedRange, .body, AtmosphereItemCard, .body, AtmosphereSectionView, .body, AtmosphereSliderRow, .body (+23 more)
 
 ### Community 3 - "EqPreset"
-Cohesion: 0.08
-Nodes (27): CaseIterable, Identifiable, BudsTab, atmosphere, .icon, .id, overview, settings (+19 more)
+Cohesion: 0.12
+Nodes (14): Combine, CoreAudio, Foundation, IOBluetooth, EqPreset, balanced, enhanceBass, enhanceTreble (+6 more)
 
 ### Community 4 - "Coordinator"
-Cohesion: 0.09
-Nodes (22): Any, CFTimeInterval, Context, DispatchWorkItem, NSEvent, NSSize, NSViewRepresentable, Coordinator (+14 more)
+Cohesion: 0.08
+Nodes (29): Any, CFTimeInterval, Context, DispatchWorkItem, NSEvent, NSObject, NSSize, NSViewRepresentable (+21 more)
 
-### Community 5 - "mr"
-Cohesion: 0.14
-Nodes (4): kt(), mr, Ut(), yr
+### Community 5 - "mc"
+Cohesion: 0.22
+Nodes (3): dc, mc(), uh()
 
 ### Community 7 - ".lockBuiltInMicrophone"
 Cohesion: 0.47
@@ -201,128 +195,128 @@ Cohesion: 0.05
 Nodes (40): 1.1 Descoberta e Conexão RFCOMM (`BudsManager.swift`), 1.2 Estrutura do Frame RCSP (`RCSPProtocol.swift`), 1. Comunicação Bluetooth & Protocolo RCSP, 2. Proteção Áudio HD (`AudioGuard.swift`), 3.1 Resolução Segura sem Servidor HTTP (`BinauralSchemeHandler`), 3.2 `ResizableWebView` (Pass-through) e Ponte Swift ↔ JS, 3.3 Catálogo Completo (46 Entradas), 3. Motor de Shaders & Backgrounds (`ShaderBackground.swift` + `BinauralBg/`) (+32 more)
 
 ### Community 12 - "Xe"
-Cohesion: 0.07
-Nodes (19): _a, ao(), cs, eo(), go, ho(), hs, io() (+11 more)
+Cohesion: 0.08
+Nodes (19): _a, ao(), co(), cs, Do, eo(), go, ho() (+11 more)
 
 ### Community 13 - "ar"
-Cohesion: 0.16
-Nodes (4): ar, dr(), pr(), rr()
+Cohesion: 0.07
+Nodes (11): ar, dr(), ft, ht, kt(), mr, Ot, pr() (+3 more)
 
 ### Community 14 - "three.min.js"
 Cohesion: 0.04
-Nodes (31): Vr(), bi(), bs, $c(), Ga, Hi(), hr(), intersectObject() (+23 more)
+Nodes (34): Vr(), bi(), bs, $c(), er(), Ga, Hi(), hr() (+26 more)
 
-### Community 15 - ".intersectMeshes"
-Cohesion: 0.15
-Nodes (3): cr, Fs(), ki()
+### Community 15 - "ke"
+Cohesion: 0.08
+Nodes (8): cr, er, ke, ki(), tr, R(), ue(), we()
 
 ### Community 16 - "constructor"
 Cohesion: 0.09
-Nodes (11): ca, constructor(), Da, v(), en, fi(), mn, V() (+3 more)
+Nodes (9): ca, constructor(), Da, v(), en, v(), mn, i() (+1 more)
 
-### Community 18 - "e"
-Cohesion: 0.11
-Nodes (25): ze, br(), co(), i(), ei, s(), t(), er() (+17 more)
+### Community 18 - "i"
+Cohesion: 0.12
+Nodes (25): ze, br(), i(), s(), t(), gi(), gn(), l() (+17 more)
 
-### Community 19 - "us"
-Cohesion: 0.13
-Nodes (4): ai, kl, Ql, us()
+### Community 19 - "kl"
+Cohesion: 0.15
+Nodes (3): kl, Ql, Yl
 
 ### Community 20 - "ya"
 Cohesion: 0.15
 Nodes (7): Ah, fh, hh, lo(), Mh, uo(), ya
 
 ### Community 21 - "gt"
-Cohesion: 0.11
-Nodes (31): ds(), F(), G(), k(), V(), gn(), s(), A() (+23 more)
+Cohesion: 0.13
+Nodes (28): ds(), F(), G(), k(), V(), s(), F(), G() (+20 more)
 
-### Community 22 - "copy"
-Cohesion: 0.07
-Nodes (6): Aa, clone(), copy(), sc, Tt, Vs
+### Community 23 - "LiquidGlassCardModifier"
+Cohesion: 0.24
+Nodes (8): Content, .body, .body, BinauralPalette, LiquidGlassCardModifier, Bool, CGFloat, ViewModifier
 
 ### Community 25 - ".copy"
-Cohesion: 0.08
-Nodes (10): er, Jt, ke, Lt, mt, Ot, ui(), ur() (+2 more)
+Cohesion: 0.18
+Nodes (4): he(), Lt, ur(), ye()
 
-### Community 26 - ".applyMatrix4"
-Cohesion: 0.14
-Nodes (3): ri(), Ea(), h()
+### Community 26 - ".handleIncomingData"
+Cohesion: 0.28
+Nodes (5): Data, Int, UInt16, UInt8, UnsafeMutableRawPointer
 
 ### Community 27 - "String"
-Cohesion: 0.15
-Nodes (17): Hashable, AtmosphereGridView, .filteredItems, ContentView, .activeBackgroundItem, .body, BinauralBackgroundCatalog, BinauralBackgroundItem (+9 more)
+Cohesion: 0.11
+Nodes (25): CaseIterable, Hashable, Identifiable, AtmosphereGridView, .filteredItems, BudsTab, atmosphere, .icon (+17 more)
 
-### Community 28 - ".normalize"
+### Community 28 - "Ne"
 Cohesion: 0.09
-Nodes (3): Ne, setDirection(), setFromCamera()
+Nodes (4): pe, ri(), ai, Ne
 
 ### Community 29 - "sn"
 Cohesion: 0.05
-Nodes (9): an, dn, fn, hn, ln, on, pn, sn (+1 more)
+Nodes (9): an, fn, hn, ln, on, pn, sn, un (+1 more)
 
 ### Community 30 - ".toJSON"
-Cohesion: 0.13
-Nodes (4): ac, r(), tc, ts()
+Cohesion: 0.11
+Nodes (4): ac, Al, r(), ts()
 
-### Community 32 - "ct"
-Cohesion: 0.16
-Nodes (3): ct(), es(), ns()
+### Community 31 - "ml"
+Cohesion: 0.10
+Nodes (3): dl, ml, Rl
+
+### Community 32 - "bt"
+Cohesion: 0.06
+Nodes (9): Aa, bt, ct(), es(), li(), ns(), qc, Ra (+1 more)
 
 ### Community 33 - "_"
 Cohesion: 0.04
-Nodes (41): _, ae(), at, bs(), bt(), ce(), ct(), dt (+33 more)
+Nodes (38): _, ae(), at, bs(), bt(), ct(), dt, Ei (+30 more)
+
+### Community 35 - ".subVectors"
+Cohesion: 0.06
+Nodes (4): qt, ht(), re, rh
 
 ### Community 36 - ".sendReadConfig"
 Cohesion: 0.23
-Nodes (7): Bool, Data, UInt16, UInt8, gestures, .body, .body
+Nodes (8): App, Scene, Bool, gestures, .body, .body, RedmiBudsMacApp, .body
 
-### Community 37 - "pi"
-Cohesion: 0.11
-Nodes (12): ci, dispose(), ni, i(), pi(), p(), Si(), ti (+4 more)
+### Community 37 - "update"
+Cohesion: 0.13
+Nodes (12): ci, fi(), pi(), p(), V(), Si(), ti, update() (+4 more)
 
 ### Community 38 - "webgl-backgrounds.js"
-Cohesion: 0.06
-Nodes (63): gt, buildStrandsPalette(), easePower2InOut(), flushSuspendedCallbacks(), getOptimizedDPR(), hexToRgb(), hexToRgbArr(), initAcidSquares() (+55 more)
-
-### Community 40 - ".getCamera"
-Cohesion: 0.21
-Nodes (3): b(), w(), xs
+Cohesion: 0.07
+Nodes (65): activeRafHandles, buildStrandsPalette(), cancelAnimationFrame(), easePower2InOut(), flushPendingResumeCallbacks(), getOptimizedDPR(), hexToRgb(), hexToRgbArr() (+57 more)
 
 ### Community 41 - "ol"
-Cohesion: 0.12
-Nodes (8): hl, ol, parseImages(), setTexturePath(), sl, uc, ul, vc
+Cohesion: 0.10
+Nodes (6): ol, pl, setTexturePath(), uc, ul, vc
 
 ### Community 42 - ".constructor"
 Cohesion: 0.18
-Nodes (8): S(), gs, oi(), M(), b(), v(), y(), ys
+Nodes (5): gs, oi(), r(), v(), ys
 
 ### Community 44 - "pt"
 Cohesion: 0.05
-Nodes (5): ft, ht, Nt, eh, pt()
+Nodes (3): Nt, eh, pt()
 
 ### Community 45 - "zt"
 Cohesion: 0.21
 Nodes (4): Ie(), Ne(), or, zt
 
 ### Community 46 - "RedmiBudsAppDelegate"
-Cohesion: 0.16
-Nodes (9): AppKit, Notification, NSApplication, NSApplicationDelegate, NSWindow, RedmiBudsAppDelegate, Bool, NSObjectProtocol (+1 more)
+Cohesion: 0.19
+Nodes (8): Notification, NSApplication, NSApplicationDelegate, NSWindow, .body, RedmiBudsAppDelegate, Bool, NSObjectProtocol
 
 ### Community 47 - ".update"
-Cohesion: 0.13
-Nodes (6): cs, is, rr, wt, xt, Ys()
-
-### Community 49 - "se"
-Cohesion: 0.06
-Nodes (5): as(), ia, is(), os(), se
-
-### Community 50 - "mi"
 Cohesion: 0.12
-Nodes (17): d(), u(), dc, y(), gi(), v(), mc(), mi() (+9 more)
+Nodes (6): Fs(), is, rr, wt, xt, Ys()
 
-### Community 51 - "_allocateTargets"
-Cohesion: 0.15
-Nodes (15): _allocateTargets(), _applyPMREM(), _blur(), _cleanup(), Et, fromCubemap(), fromEquirectangular(), fromScene() (+7 more)
+### Community 50 - "us"
+Cohesion: 0.11
+Nodes (17): clone(), d(), u(), y(), A(), mi(), g(), m() (+9 more)
+
+### Community 51 - "Wn"
+Cohesion: 0.13
+Nodes (21): _allocateTargets(), _applyPMREM(), _blur(), _cleanup(), compileCubemapShader(), compileEquirectangularShader(), _compileMaterial(), fromCubemap() (+13 more)
 
 ### Community 52 - "fo"
 Cohesion: 0.24
@@ -334,114 +328,94 @@ Nodes (3): jo, wo, xo
 
 ### Community 56 - "tn"
 Cohesion: 0.05
-Nodes (8): bo, dt(), $e(), Ke(), Qe(), ss(), tn, ut()
+Nodes (9): bo, dt(), $e(), is(), Ke(), ms(), Qe(), tn (+1 more)
+
+### Community 57 - ".fromArray"
+Cohesion: 0.10
+Nodes (5): bindSkeletons(), el, oc, parseGeometries(), parseSkeletons()
 
 ### Community 59 - "zl"
-Cohesion: 0.20
-Nodes (4): n(), parseShapes(), Yl, zl
+Cohesion: 0.24
+Nodes (3): n(), parseShapes(), zl
 
 ### Community 60 - "UInt8"
-Cohesion: 0.34
-Nodes (6): RcspPacket, RCSPProtocol, Bool, Data, UInt16, UInt8
+Cohesion: 0.21
+Nodes (9): BatteryLevel, RcspPacket, RCSPProtocol, RcspStreamParser, Bool, Data, Int, UInt16 (+1 more)
 
-### Community 61 - "bt"
-Cohesion: 0.15
-Nodes (6): bt, ii, li(), parseTextures(), Ra, Mt()
+### Community 61 - "GestureType"
+Cohesion: 0.25
+Nodes (8): GestureType, doubleTap, .id, longPress, singleTap, .title, tripleTap, String
 
 ### Community 63 - "Ce"
-Cohesion: 0.09
-Nodes (5): Ee(), Re(), Te(), Ce, sh
-
-### Community 64 - "Kn"
-Cohesion: 0.11
-Nodes (4): fs, Jl, Kn, vl()
+Cohesion: 0.06
+Nodes (7): Ee(), Re(), Te(), xe(), Ce, sh, Wl
 
 ### Community 66 - "Na"
 Cohesion: 0.18
 Nodes (5): Ba, Ko, Na, _o, to()
 
-### Community 67 - "AtmosphereSectionView"
-Cohesion: 0.28
-Nodes (9): ClosedRange, AtmosphereSectionView, .body, AtmosphereSliderRow, .body, AtmosphereSlidersCard, .body, Double (+1 more)
-
-### Community 68 - "RCSPProtocol.swift"
-Cohesion: 0.16
-Nodes (7): Combine, CoreAudio, Foundation, IOBluetooth, BatteryLevel, RcspStreamParser, Int
+### Community 67 - "ShaderBackground.swift"
+Cohesion: 0.50
+Nodes (3): AppKit, SwiftUI, WebKit
 
 ### Community 69 - "At"
-Cohesion: 0.05
-Nodes (5): me(), pe, xe(), At, fe
-
-### Community 70 - ".getRenderList"
-Cohesion: 0.17
-Nodes (3): ci(), nr, zr
+Cohesion: 0.06
+Nodes (3): me(), At, fe
 
 ### Community 71 - "U"
-Cohesion: 0.06
-Nodes (13): ai(), di(), gi(), hi(), ii(), li(), mi(), ni() (+5 more)
+Cohesion: 0.05
+Nodes (16): ai(), di(), fi(), gi(), hi(), ii(), li(), mi() (+8 more)
 
-### Community 74 - "BinauralSchemeHandler"
-Cohesion: 0.25
-Nodes (7): NSObject, ObjectIdentifier, BinauralSchemeHandler, Bool, Data, URL, WKURLSchemeHandler
+### Community 75 - "q"
+Cohesion: 0.24
+Nodes (3): p(), q, zi()
 
 ### Community 76 - "ws"
-Cohesion: 0.15
-Nodes (13): C(), f(), setValue(), uh(), ws(), At(), Ct(), Dt() (+5 more)
-
-### Community 77 - ".dot"
-Cohesion: 0.18
-Nodes (4): ht(), rt, setFromCartesianCoords(), setFromVector3()
-
-### Community 78 - "parse"
-Cohesion: 0.22
-Nodes (7): bindSkeletons(), oc, parse(), parseAnimations(), parseGeometries(), parseSkeletons(), pc
+Cohesion: 0.09
+Nodes (17): dispose(), ei, C(), f(), ni, rt, Tt, ws() (+9 more)
 
 ### Community 81 - "sr"
-Cohesion: 0.12
-Nodes (14): v(), H, J, _r, sr(), C(), et(), j() (+6 more)
+Cohesion: 0.15
+Nodes (12): v(), H, J, _r, sr(), C(), et(), j() (+4 more)
 
-### Community 82 - "updateMatrixWorld"
-Cohesion: 0.13
-Nodes (4): _s(), n(), _sceneToCubeUV(), updateMatrixWorld()
-
-### Community 85 - "qh"
-Cohesion: 0.33
-Nodes (7): compileCubemapShader(), compileEquirectangularShader(), _compileMaterial(), $h(), Kh(), qh(), tu()
+### Community 82 - "copy"
+Cohesion: 0.06
+Nodes (15): _e(), copy(), Ea(), S(), hs, jn(), qn, _s() (+7 more)
 
 ### Community 86 - "W"
 Cohesion: 0.05
-Nodes (19): be(), bi(), _i(), nn(), on, pn, pt, rn (+11 more)
+Nodes (22): be(), bi(), gt, _i(), Jt, mt, nn(), on (+14 more)
+
+### Community 88 - "bind"
+Cohesion: 0.40
+Nodes (3): bind(), getValue(), setValue()
 
 ### Community 89 - "K"
 Cohesion: 0.21
 Nodes (3): br, K, kr
 
 ### Community 93 - "parseObject"
-Cohesion: 0.13
-Nodes (6): fa, $l, parseObject(), ta, Wl, Wn
+Cohesion: 0.10
+Nodes (7): fa, $l, parseObject(), Rs, ta, tc, Vs
 
 ### Community 94 - "Lc"
 Cohesion: 0.08
 Nodes (4): bc, getInput(), getOutput(), Lc
 
-### Community 108 - "RedmiBudsMacApp"
-Cohesion: 0.67
-Nodes (3): App, Scene, RedmiBudsMacApp
+### Community 96 - "e"
+Cohesion: 0.14
+Nodes (14): cl, hl, ii, il(), load(), or(), parse(), parseAnimations() (+6 more)
 
 ### Community 109 - "tn"
-Cohesion: 0.15
-Nodes (6): fr(), A(), E(), m(), ns(), tn
-
-### Community 116 - ".subVectors"
-Cohesion: 0.10
-Nodes (4): he(), ve, je, jn()
+Cohesion: 0.13
+Nodes (7): cs, fr(), A(), E(), m(), ns(), tn
 
 ### Community 123 - "V"
 Cohesion: 0.08
 Nodes (4): De(), ji(), qi(), V
 
 ### Community 130 - "it"
-Cohesion: 0.17
+Cohesion: 0.15
 Nodes (3): Ds(), it, St
 
 ### Community 136 - ".z"
@@ -449,24 +423,24 @@ Cohesion: 0.08
 Nodes (4): Gs(), Hs(), qs(), Xs()
 
 ## Knowledge Gaps
-- **97 isolated node(s):** `PackageDescription`, `CoreAudio`, `IOBluetooth`, `Combine`, `overview` (+92 more)
-  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 740 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
-- **43 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+- **99 isolated node(s):** `PackageDescription`, `CoreAudio`, `IOBluetooth`, `Combine`, `overview` (+94 more)
+  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 743 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
+- **42 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `_` connect `_` to `it`, `mr`, `.z`, `ar`, `three.min.js`, `.intersectMeshes`, `e`, `.copy`, `.applyMatrix4`, `le`, `en`, `.multiplyScalar`, `webgl-backgrounds.js`, `pt`, `zt`, `.update`, `.x`, `gr`, `Ce`, `At`, `.getRenderList`, `U`, `q`, `sr`, `W`, `K`, `.lookAt`, `tn`, `ks`, `.subVectors`, `V`?**
+- **Why does `_` connect `_` to `it`, `.z`, `ar`, `three.min.js`, `ke`, `i`, `.copy`, `Ne`, `le`, `en`, `.subVectors`, `webgl-backgrounds.js`, `pt`, `zt`, `.update`, `.x`, `gr`, `Ce`, `At`, `.getRenderList`, `U`, `.makeRotationFromQuaternion`, `q`, `sr`, `copy`, `W`, `K`, `tn`, `ks`, `V`?**
   _High betweenness centrality (0.174) - this node is a cross-community bridge._
-- **Why does `ws()` connect `ws` to `Lt`, `Xe`, `three.min.js`, `constructor`, `e`, `us`, `gt`, `copy`, `yo`, `.applyMatrix4`, `.multiplyScalar`, `pi`, `.getCamera`, `.constructor`, `se`, `mi`, `_allocateTargets`, `vt`, `tn`, `bt`, `q`, `parse`, `St`, `sr`, `updateMatrixWorld`, `W`, `K`?**
+- **Why does `ws()` connect `ws` to `mc`, `Lt`, `Xe`, `three.min.js`, `ke`, `constructor`, `i`, `gt`, `yo`, `Ne`, `bt`, `update`, `.constructor`, `se`, `us`, `vt`, `tn`, `.fromArray`, `ia`, `.multiplyScalar`, `q`, `St`, `sr`, `copy`, `W`, `K`?**
   _High betweenness centrality (0.166) - this node is a cross-community bridge._
-- **Why does `Lt` connect `Lt` to `Xe`, `three.min.js`, `constructor`, `yt`, `e`, `gt`, `copy`, `.fromArray`, `.applyMatrix4`, `.normalize`, `sn`, `ec`, `.multiplyScalar`, `pi`, `.getCamera`, `.constructor`, `.getX`, `pt`, `se`, `mi`, `tn`, `nl`, `zl`, `Ce`, `At`, `.length`, `ws`, `.dot`, `W`, `.lookAt`, `.applyMatrix3`, `jt`, `.subVectors`?**
+- **Why does `Lt` connect `Lt` to `three.min.js`, `constructor`, `yt`, `i`, `kl`, `gt`, `.constructor`, `Ne`, `sn`, `ec`, `.subVectors`, `.constructor`, `.getX`, `pt`, `ls`, `us`, `tn`, `.fromArray`, `Ce`, `At`, `.multiplyScalar`, `ws`, `copy`, `W`, `.applyMatrix3`, `jt`?**
   _High betweenness centrality (0.062) - this node is a cross-community bridge._
 - **Are the 21 inferred relationships involving `ws()` (e.g. with `L()` and `R()`) actually correct?**
   _`ws()` has 21 INFERRED edges - model-reasoned connections that need verification._
 - **What connects `PackageDescription`, `CoreAudio`, `IOBluetooth` to the rest of the system?**
-  _97 weakly-connected nodes found - possible documentation gaps or missing edges._
+  _99 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `View` be split into smaller, more focused modules?**
-  _Cohesion score 0.0990990990990991 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.11895161290322581 - nodes in this community are weakly interconnected._
 - **Should `EqPreset` be split into smaller, more focused modules?**
-  _Cohesion score 0.08262108262108261 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.11764705882352941 - nodes in this community are weakly interconnected._
