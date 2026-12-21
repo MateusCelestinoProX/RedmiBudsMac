@@ -2550,6 +2550,26 @@ window.renderWebGLBackground = function(type) {
   const container = document.getElementById('bg-webgl-container');
   if (!container) return;
 
+  const galleryTypes = ['gym', 'flowers', 'red', 'soft', 'motivation', 'api', 'video', 'videobackground', 'random'];
+  if (galleryTypes.includes(type) || (typeof type === 'string' && (type.startsWith('gallery_') || type.startsWith('gallery-') || type.startsWith('galeria-')))) {
+    if (typeof currentBgSession !== 'undefined') currentBgSession++;
+    if (currentCleanup) {
+      try { currentCleanup(); } catch (e) {}
+      currentCleanup = null;
+    }
+    const oldCv = container.querySelectorAll('canvas');
+    oldCv.forEach(cv => {
+      try {
+        const gl = cv.getContext('webgl2') || cv.getContext('webgl');
+        if (gl) gl.getExtension('WEBGL_lose_context')?.loseContext();
+        cv.width = 1; cv.height = 1;
+      } catch (e) {}
+    });
+    container.innerHTML = '';
+    currentActiveType = null;
+    return;
+  }
+
   // Incrementa a sessão para que qualquer frame do shader anterior aborte instantaneamente
   currentBgSession++; pendingResumeCallbacks.clear(); activeRafHandles.clear();
 
