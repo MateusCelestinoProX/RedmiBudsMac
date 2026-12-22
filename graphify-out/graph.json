@@ -14520,7 +14520,7 @@
       "file_type": "code",
       "norm_label": "easepower2inout()",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L4377"
+      "source_location": "L4397"
     },
     {
       "id": "sources_redmibudsmac_resources_binauralbg_js_webgl_backgrounds_flushpendingresumecallbacks",
@@ -14568,7 +14568,7 @@
       "file_type": "code",
       "norm_label": "hextorgbarr()",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L4352"
+      "source_location": "L4372"
     },
     {
       "id": "sources_redmibudsmac_resources_binauralbg_js_webgl_backgrounds_hextovec4arr",
@@ -14580,7 +14580,7 @@
       "file_type": "code",
       "norm_label": "hextovec4arr()",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L10273"
+      "source_location": "L10293"
     },
     {
       "id": "sources_redmibudsmac_resources_binauralbg_js_webgl_backgrounds_initacidsquares",
@@ -14592,7 +14592,7 @@
       "file_type": "code",
       "norm_label": "initacidsquares()",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L10290"
+      "source_location": "L10310"
     },
     {
       "id": "sources_redmibudsmac_resources_binauralbg_js_webgl_backgrounds_initantigravity",
@@ -14604,7 +14604,7 @@
       "file_type": "code",
       "norm_label": "initantigravity()",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L4556"
+      "source_location": "L4576"
     },
     {
       "id": "sources_redmibudsmac_resources_binauralbg_js_webgl_backgrounds_initaurora",
@@ -14616,7 +14616,7 @@
       "file_type": "code",
       "norm_label": "initaurora()",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L4719"
+      "source_location": "L4739"
     },
     {
       "id": "sources_redmibudsmac_resources_binauralbg_js_webgl_backgrounds_initbalatro",
@@ -14628,7 +14628,7 @@
       "file_type": "code",
       "norm_label": "initbalatro()",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L3626"
+      "source_location": "L3646"
     },
     {
       "id": "sources_redmibudsmac_resources_binauralbg_js_webgl_backgrounds_initbalatro_hextovec4",
@@ -14640,7 +14640,7 @@
       "file_type": "code",
       "norm_label": "hextovec4()",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L3635"
+      "source_location": "L3655"
     },
     {
       "id": "sources_redmibudsmac_resources_binauralbg_js_webgl_backgrounds_initbeams",
@@ -14652,7 +14652,7 @@
       "file_type": "code",
       "norm_label": "initbeams()",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L7354"
+      "source_location": "L7374"
     },
     {
       "id": "sources_redmibudsmac_resources_binauralbg_js_webgl_backgrounds_initbeams_createstackedplanesbuffergeometry",
@@ -14664,7 +14664,7 @@
       "file_type": "code",
       "norm_label": "createstackedplanesbuffergeometry()",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L7495"
+      "source_location": "L7515"
     },
     {
       "id": "sources_redmibudsmac_resources_binauralbg_js_webgl_backgrounds_initbeams_extendmaterial",
@@ -14676,7 +14676,7 @@
       "file_type": "code",
       "norm_label": "extendmaterial()",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L7456"
+      "source_location": "L7476"
     },
     {
       "id": "sources_redmibudsmac_resources_binauralbg_js_webgl_backgrounds_initdarkveil",
@@ -14724,7 +14724,7 @@
       "file_type": "code",
       "norm_label": "initevileye()",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L7122"
+      "source_location": "L7142"
     },
     {
       "id": "sources_redmibudsmac_resources_binauralbg_js_webgl_backgrounds_initevileye_generatenoisetexture",
@@ -14736,7 +14736,7 @@
       "file_type": "code",
       "norm_label": "generatenoisetexture()",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L7143"
+      "source_location": "L7163"
     },
     {
       "id": "sources_redmibudsmac_resources_binauralbg_js_webgl_backgrounds_initevileye_generatenoisetexture_hash",
@@ -14748,7 +14748,7 @@
       "file_type": "code",
       "norm_label": "hash()",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L7145"
+      "source_location": "L7165"
     },
     {
       "id": "sources_redmibudsmac_resources_binauralbg_js_webgl_backgrounds_initevileye_generatenoisetexture_noise",
@@ -14760,7 +14760,7 @@
       "file_type": "code",
       "norm_label": "noise()",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L7150"
+      "source_location": "L7170"
     },
     {
       "id": "sources_redmibudsmac_resources_binauralbg_js_webgl_backgrounds_initevileye_hextovec3",
@@ -14772,7 +14772,7 @@
       "file_type": "code",
       "norm_label": "hextovec3()",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L7136"
+      "source_location": "L7156"
     },
     {
       "id": "sources_redmibudsmac_resources_binauralbg_js_webgl_backgrounds_initfaultyterminal",
@@ -14784,7 +14784,7 @@
       "file_type": "code",
       "norm_label": "initfaultyterminal()",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L3804"
+      "source_location": "L3824"
     },
     {
       "id": "sources_redmibudsmac_resources_binauralbg_js_webgl_backgrounds_initferrofluid",
@@ -14808,7 +14808,7 @@
       "file_type": "code",
       "norm_label": "initfloatinglines()",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L7677"
+      "source_location": "L7697"
     },
     {
       "id": "sources_redmibudsmac_resources_binauralbg_js_webgl_backgrounds_initfloatinglines_hextovec3",
@@ -14820,7 +14820,7 @@
       "file_type": "code",
       "norm_label": "hextovec3()",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L7898"
+      "source_location": "L7918"
     },
     {
       "id": "sources_redmibudsmac_resources_binauralbg_js_webgl_backgrounds_initghostfibers",
@@ -14844,7 +14844,7 @@
       "file_type": "code",
       "norm_label": "initgridscan()",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L9306"
+      "source_location": "L9326"
     },
     {
       "id": "sources_redmibudsmac_resources_binauralbg_js_webgl_backgrounds_initgridscan_smoothdampvec2",
@@ -14856,7 +14856,7 @@
       "file_type": "code",
       "norm_label": "smoothdampvec2()",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L9339"
+      "source_location": "L9359"
     },
     {
       "id": "sources_redmibudsmac_resources_binauralbg_js_webgl_backgrounds_initgridscan_srgbcolor",
@@ -14868,7 +14868,7 @@
       "file_type": "code",
       "norm_label": "srgbcolor()",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L9334"
+      "source_location": "L9354"
     },
     {
       "id": "sources_redmibudsmac_resources_binauralbg_js_webgl_backgrounds_initletterglitch",
@@ -14880,7 +14880,7 @@
       "file_type": "code",
       "norm_label": "initletterglitch()",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L4865"
+      "source_location": "L4885"
     },
     {
       "id": "sources_redmibudsmac_resources_binauralbg_js_webgl_backgrounds_initlightning",
@@ -14892,7 +14892,7 @@
       "file_type": "code",
       "norm_label": "initlightning()",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L6960"
+      "source_location": "L6980"
     },
     {
       "id": "sources_redmibudsmac_resources_binauralbg_js_webgl_backgrounds_initlighttunnel",
@@ -14904,7 +14904,7 @@
       "file_type": "code",
       "norm_label": "initlighttunnel()",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L10539"
+      "source_location": "L10559"
     },
     {
       "id": "sources_redmibudsmac_resources_binauralbg_js_webgl_backgrounds_initlinewaves",
@@ -14916,7 +14916,7 @@
       "file_type": "code",
       "norm_label": "initlinewaves()",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L9959"
+      "source_location": "L9979"
     },
     {
       "id": "sources_redmibudsmac_resources_binauralbg_js_webgl_backgrounds_initlinewaves_handlemouseleave",
@@ -14928,7 +14928,7 @@
       "file_type": "code",
       "norm_label": "handlemouseleave()",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L10012"
+      "source_location": "L10032"
     },
     {
       "id": "sources_redmibudsmac_resources_binauralbg_js_webgl_backgrounds_initlinewaves_handlemousemove",
@@ -14940,7 +14940,7 @@
       "file_type": "code",
       "norm_label": "handlemousemove()",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L10001"
+      "source_location": "L10021"
     },
     {
       "id": "sources_redmibudsmac_resources_binauralbg_js_webgl_backgrounds_initlinewaves_hextovec3",
@@ -14952,7 +14952,7 @@
       "file_type": "code",
       "norm_label": "hextovec3()",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L9977"
+      "source_location": "L9997"
     },
     {
       "id": "sources_redmibudsmac_resources_binauralbg_js_webgl_backgrounds_initlinewaves_resize",
@@ -14964,7 +14964,7 @@
       "file_type": "code",
       "norm_label": "resize()",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L10176"
+      "source_location": "L10196"
     },
     {
       "id": "sources_redmibudsmac_resources_binauralbg_js_webgl_backgrounds_initlinewaves_update",
@@ -14976,7 +14976,7 @@
       "file_type": "code",
       "norm_label": "update()",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L10195"
+      "source_location": "L10215"
     },
     {
       "id": "sources_redmibudsmac_resources_binauralbg_js_webgl_backgrounds_initliquidchrome",
@@ -14988,7 +14988,7 @@
       "file_type": "code",
       "norm_label": "initliquidchrome()",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L9803"
+      "source_location": "L9823"
     },
     {
       "id": "sources_redmibudsmac_resources_binauralbg_js_webgl_backgrounds_initliquidchrome_handlemousemove",
@@ -15000,7 +15000,7 @@
       "file_type": "code",
       "norm_label": "handlemousemove()",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L9908"
+      "source_location": "L9928"
     },
     {
       "id": "sources_redmibudsmac_resources_binauralbg_js_webgl_backgrounds_initliquidchrome_handletouchmove",
@@ -15012,7 +15012,7 @@
       "file_type": "code",
       "norm_label": "handletouchmove()",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L9916"
+      "source_location": "L9936"
     },
     {
       "id": "sources_redmibudsmac_resources_binauralbg_js_webgl_backgrounds_initliquidchrome_resize",
@@ -15024,7 +15024,7 @@
       "file_type": "code",
       "norm_label": "resize()",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L9898"
+      "source_location": "L9918"
     },
     {
       "id": "sources_redmibudsmac_resources_binauralbg_js_webgl_backgrounds_initliquidchrome_update",
@@ -15036,7 +15036,7 @@
       "file_type": "code",
       "norm_label": "update()",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L9933"
+      "source_location": "L9953"
     },
     {
       "id": "sources_redmibudsmac_resources_binauralbg_js_webgl_backgrounds_initliquidether",
@@ -15048,7 +15048,7 @@
       "file_type": "code",
       "norm_label": "initliquidether()",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L5190"
+      "source_location": "L5210"
     },
     {
       "id": "sources_redmibudsmac_resources_binauralbg_js_webgl_backgrounds_initliquidether_makepalettetexture",
@@ -15060,7 +15060,7 @@
       "file_type": "code",
       "norm_label": "makepalettetexture()",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L5219"
+      "source_location": "L5239"
     },
     {
       "id": "sources_redmibudsmac_resources_binauralbg_js_webgl_backgrounds_initmagicrings",
@@ -15072,7 +15072,7 @@
       "file_type": "code",
       "norm_label": "initmagicrings()",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L9073"
+      "source_location": "L9093"
     },
     {
       "id": "sources_redmibudsmac_resources_binauralbg_js_webgl_backgrounds_initmoltenmetal",
@@ -15084,7 +15084,7 @@
       "file_type": "code",
       "norm_label": "initmoltenmetal()",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L10426"
+      "source_location": "L10446"
     },
     {
       "id": "sources_redmibudsmac_resources_binauralbg_js_webgl_backgrounds_initmorphslider",
@@ -15096,7 +15096,7 @@
       "file_type": "code",
       "norm_label": "initmorphslider()",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L4381"
+      "source_location": "L4401"
     },
     {
       "id": "sources_redmibudsmac_resources_binauralbg_js_webgl_backgrounds_initorb",
@@ -15108,7 +15108,7 @@
       "file_type": "code",
       "norm_label": "initorb()",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L6249"
+      "source_location": "L6269"
     },
     {
       "id": "sources_redmibudsmac_resources_binauralbg_js_webgl_backgrounds_initorb_hextovec3",
@@ -15120,7 +15120,7 @@
       "file_type": "code",
       "norm_label": "hextovec3()",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L6280"
+      "source_location": "L6300"
     },
     {
       "id": "sources_redmibudsmac_resources_binauralbg_js_webgl_backgrounds_initorb_hsltorgb",
@@ -15132,7 +15132,7 @@
       "file_type": "code",
       "norm_label": "hsltorgb()",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L6258"
+      "source_location": "L6278"
     },
     {
       "id": "sources_redmibudsmac_resources_binauralbg_js_webgl_backgrounds_initparticles",
@@ -15156,7 +15156,7 @@
       "file_type": "code",
       "norm_label": "initpixelblast()",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L8760"
+      "source_location": "L8780"
     },
     {
       "id": "sources_redmibudsmac_resources_binauralbg_js_webgl_backgrounds_initplasma",
@@ -15168,7 +15168,7 @@
       "file_type": "code",
       "norm_label": "initplasma()",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L5024"
+      "source_location": "L5044"
     },
     {
       "id": "sources_redmibudsmac_resources_binauralbg_js_webgl_backgrounds_initplasmawave",
@@ -15204,7 +15204,7 @@
       "file_type": "code",
       "norm_label": "initprism()",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L6592"
+      "source_location": "L6612"
     },
     {
       "id": "sources_redmibudsmac_resources_binauralbg_js_webgl_backgrounds_initprismaticburst",
@@ -15216,7 +15216,7 @@
       "file_type": "code",
       "norm_label": "initprismaticburst()",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L6780"
+      "source_location": "L6800"
     },
     {
       "id": "sources_redmibudsmac_resources_binauralbg_js_webgl_backgrounds_initradar",
@@ -15228,7 +15228,7 @@
       "file_type": "code",
       "norm_label": "initradar()",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L8273"
+      "source_location": "L8293"
     },
     {
       "id": "sources_redmibudsmac_resources_binauralbg_js_webgl_backgrounds_initradar_handlemouseleave",
@@ -15240,7 +15240,7 @@
       "file_type": "code",
       "norm_label": "handlemouseleave()",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L8412"
+      "source_location": "L8432"
     },
     {
       "id": "sources_redmibudsmac_resources_binauralbg_js_webgl_backgrounds_initradar_handlemousemove",
@@ -15252,7 +15252,7 @@
       "file_type": "code",
       "norm_label": "handlemousemove()",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L8401"
+      "source_location": "L8421"
     },
     {
       "id": "sources_redmibudsmac_resources_binauralbg_js_webgl_backgrounds_initradar_hextovec3",
@@ -15264,7 +15264,7 @@
       "file_type": "code",
       "norm_label": "hextovec3()",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L8293"
+      "source_location": "L8313"
     },
     {
       "id": "sources_redmibudsmac_resources_binauralbg_js_webgl_backgrounds_initradar_resize",
@@ -15276,7 +15276,7 @@
       "file_type": "code",
       "norm_label": "resize()",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L8445"
+      "source_location": "L8465"
     },
     {
       "id": "sources_redmibudsmac_resources_binauralbg_js_webgl_backgrounds_initradar_update",
@@ -15288,7 +15288,7 @@
       "file_type": "code",
       "norm_label": "update()",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L8466"
+      "source_location": "L8486"
     },
     {
       "id": "sources_redmibudsmac_resources_binauralbg_js_webgl_backgrounds_initripplegrid",
@@ -15300,7 +15300,7 @@
       "file_type": "code",
       "norm_label": "initripplegrid()",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L8506"
+      "source_location": "L8526"
     },
     {
       "id": "sources_redmibudsmac_resources_binauralbg_js_webgl_backgrounds_initsiderays",
@@ -15324,7 +15324,7 @@
       "file_type": "code",
       "norm_label": "initsilk()",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L8106"
+      "source_location": "L8126"
     },
     {
       "id": "sources_redmibudsmac_resources_binauralbg_js_webgl_backgrounds_initsoftaurora",
@@ -15384,7 +15384,7 @@
       "file_type": "code",
       "norm_label": "inittopography()",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L3408"
+      "source_location": "L3428"
     },
     {
       "id": "sources_redmibudsmac_resources_binauralbg_js_webgl_backgrounds_initwebthreads",
@@ -15396,7 +15396,7 @@
       "file_type": "code",
       "norm_label": "initwebthreads()",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L3184"
+      "source_location": "L3204"
     },
     {
       "id": "sources_redmibudsmac_resources_binauralbg_js_webgl_backgrounds_isenginesuspended",
@@ -15420,7 +15420,7 @@
       "file_type": "code",
       "norm_label": "makemorphfallbacktexture()",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L4359"
+      "source_location": "L4379"
     },
     {
       "id": "sources_redmibudsmac_resources_binauralbg_js_webgl_backgrounds_origintoflip",
@@ -30093,7 +30093,7 @@
       "file_type": "code",
       "norm_label": "morph_default_images",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L4174"
+      "source_location": "L4194"
     },
     {
       "id": "sources_redmibudsmac_resources_binauralbg_js_webgl_backgrounds_morph_transitions",
@@ -30104,7 +30104,7 @@
       "file_type": "code",
       "norm_label": "morph_transitions",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L4172"
+      "source_location": "L4192"
     },
     {
       "id": "sources_redmibudsmac_resources_binauralbg_js_webgl_backgrounds_pendingresumecallbacks",
@@ -60930,7 +60930,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L10302",
+      "source_location": "L10322",
       "weight": 1.0
     },
     {
@@ -60942,7 +60942,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L10369",
+      "source_location": "L10389",
       "weight": 1.0
     },
     {
@@ -60954,7 +60954,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L10412",
+      "source_location": "L10432",
       "weight": 1.0
     },
     {
@@ -60966,7 +60966,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L10417",
+      "source_location": "L10437",
       "weight": 1.0
     },
     {
@@ -60978,7 +60978,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L4583",
+      "source_location": "L4603",
       "weight": 1.0
     },
     {
@@ -60990,7 +60990,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L4638",
+      "source_location": "L4658",
       "weight": 1.0
     },
     {
@@ -61002,7 +61002,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L4643",
+      "source_location": "L4663",
       "weight": 1.0
     },
     {
@@ -61014,7 +61014,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L4706",
+      "source_location": "L4726",
       "weight": 1.0
     },
     {
@@ -61026,7 +61026,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L4796",
+      "source_location": "L4816",
       "weight": 1.0
     },
     {
@@ -61038,7 +61038,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L4838",
+      "source_location": "L4858",
       "weight": 1.0
     },
     {
@@ -61050,7 +61050,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L4844",
+      "source_location": "L4864",
       "weight": 1.0
     },
     {
@@ -61062,7 +61062,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L4855",
+      "source_location": "L4875",
       "weight": 1.0
     },
     {
@@ -61074,7 +61074,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L3716",
+      "source_location": "L3736",
       "weight": 1.0
     },
     {
@@ -61086,7 +61086,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L3763",
+      "source_location": "L3783",
       "weight": 1.0
     },
     {
@@ -61098,7 +61098,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L3793",
+      "source_location": "L3813",
       "weight": 1.0
     },
     {
@@ -61110,36 +61110,12 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L7548",
+      "source_location": "L7568",
       "weight": 1.0
     },
     {
       "source": "sources_redmibudsmac_resources_binauralbg_js_webgl_backgrounds_initbeams",
       "target": "sources_redmibudsmac_resources_binauralbg_js_webgl_backgrounds_initlinewaves_resize",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L7644",
-      "weight": 1.0
-    },
-    {
-      "source": "sources_redmibudsmac_resources_binauralbg_js_webgl_backgrounds_initbeams",
-      "target": "sources_redmibudsmac_resources_binauralbg_js_webgl_backgrounds_requestanimationframe",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L7651",
-      "weight": 1.0
-    },
-    {
-      "source": "sources_redmibudsmac_resources_binauralbg_js_webgl_backgrounds_initbeams",
-      "target": "sources_redmibudsmac_resources_binauralbg_js_webgl_backgrounds_cancelanimationframe",
       "relation": "calls",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -61147,6 +61123,30 @@
       "context": "call",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
       "source_location": "L7664",
+      "weight": 1.0
+    },
+    {
+      "source": "sources_redmibudsmac_resources_binauralbg_js_webgl_backgrounds_initbeams",
+      "target": "sources_redmibudsmac_resources_binauralbg_js_webgl_backgrounds_requestanimationframe",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
+      "source_location": "L7671",
+      "weight": 1.0
+    },
+    {
+      "source": "sources_redmibudsmac_resources_binauralbg_js_webgl_backgrounds_initbeams",
+      "target": "sources_redmibudsmac_resources_binauralbg_js_webgl_backgrounds_cancelanimationframe",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
+      "source_location": "L7684",
       "weight": 1.0
     },
     {
@@ -61242,7 +61242,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L7243",
+      "source_location": "L7263",
       "weight": 1.0
     },
     {
@@ -61254,7 +61254,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L7294",
+      "source_location": "L7314",
       "weight": 1.0
     },
     {
@@ -61266,7 +61266,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L7309",
+      "source_location": "L7329",
       "weight": 1.0
     },
     {
@@ -61278,7 +61278,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L7314",
+      "source_location": "L7334",
       "weight": 1.0
     },
     {
@@ -61290,7 +61290,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L7339",
+      "source_location": "L7359",
       "weight": 1.0
     },
     {
@@ -61302,7 +61302,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L4037",
+      "source_location": "L4057",
       "weight": 1.0
     },
     {
@@ -61314,7 +61314,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L4046",
+      "source_location": "L4066",
       "weight": 1.0
     },
     {
@@ -61326,7 +61326,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L4099",
+      "source_location": "L4119",
       "weight": 1.0
     },
     {
@@ -61338,7 +61338,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L4111",
+      "source_location": "L4131",
       "weight": 1.0
     },
     {
@@ -61350,7 +61350,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L4161",
+      "source_location": "L4181",
       "weight": 1.0
     },
     {
@@ -61422,7 +61422,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L7941",
+      "source_location": "L7961",
       "weight": 1.0
     },
     {
@@ -61434,7 +61434,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L7991",
+      "source_location": "L8011",
       "weight": 1.0
     },
     {
@@ -61446,7 +61446,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L8032",
+      "source_location": "L8052",
       "weight": 1.0
     },
     {
@@ -61458,7 +61458,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L8064",
+      "source_location": "L8084",
       "weight": 1.0
     },
     {
@@ -61470,7 +61470,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L8089",
+      "source_location": "L8109",
       "weight": 1.0
     },
     {
@@ -61542,7 +61542,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L9644",
+      "source_location": "L9664",
       "weight": 1.0
     },
     {
@@ -61554,7 +61554,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L9723",
+      "source_location": "L9743",
       "weight": 1.0
     },
     {
@@ -61566,7 +61566,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L9759",
+      "source_location": "L9779",
       "weight": 1.0
     },
     {
@@ -61578,7 +61578,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L9781",
+      "source_location": "L9801",
       "weight": 1.0
     },
     {
@@ -61590,7 +61590,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L4931",
+      "source_location": "L4951",
       "weight": 1.0
     },
     {
@@ -61602,7 +61602,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L4979",
+      "source_location": "L4999",
       "weight": 1.0
     },
     {
@@ -61614,7 +61614,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L4989",
+      "source_location": "L5009",
       "weight": 1.0
     },
     {
@@ -61626,7 +61626,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L5015",
+      "source_location": "L5035",
       "weight": 1.0
     },
     {
@@ -61638,7 +61638,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L7049",
+      "source_location": "L7069",
       "weight": 1.0
     },
     {
@@ -61650,7 +61650,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L7085",
+      "source_location": "L7105",
       "weight": 1.0
     },
     {
@@ -61662,7 +61662,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L7091",
+      "source_location": "L7111",
       "weight": 1.0
     },
     {
@@ -61674,7 +61674,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L7112",
+      "source_location": "L7132",
       "weight": 1.0
     },
     {
@@ -61686,7 +61686,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L10549",
+      "source_location": "L10569",
       "weight": 1.0
     },
     {
@@ -61698,7 +61698,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L10609",
+      "source_location": "L10629",
       "weight": 1.0
     },
     {
@@ -61710,7 +61710,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L10644",
+      "source_location": "L10664",
       "weight": 1.0
     },
     {
@@ -61722,31 +61722,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L10649",
-      "weight": 1.0
-    },
-    {
-      "source": "sources_redmibudsmac_resources_binauralbg_js_webgl_backgrounds_initlinewaves",
-      "target": "sources_redmibudsmac_resources_binauralbg_js_webgl_backgrounds_requestanimationframe",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L10215",
-      "weight": 1.0
-    },
-    {
-      "source": "sources_redmibudsmac_resources_binauralbg_js_webgl_backgrounds_initlinewaves",
-      "target": "sources_redmibudsmac_resources_binauralbg_js_webgl_backgrounds_cancelanimationframe",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L10218",
+      "source_location": "L10669",
       "weight": 1.0
     },
     {
@@ -61758,7 +61734,31 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L9986",
+      "source_location": "L10006",
+      "weight": 1.0
+    },
+    {
+      "source": "sources_redmibudsmac_resources_binauralbg_js_webgl_backgrounds_initlinewaves",
+      "target": "sources_redmibudsmac_resources_binauralbg_js_webgl_backgrounds_requestanimationframe",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
+      "source_location": "L10235",
+      "weight": 1.0
+    },
+    {
+      "source": "sources_redmibudsmac_resources_binauralbg_js_webgl_backgrounds_initlinewaves",
+      "target": "sources_redmibudsmac_resources_binauralbg_js_webgl_backgrounds_cancelanimationframe",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
+      "source_location": "L10238",
       "weight": 1.0
     },
     {
@@ -61770,7 +61770,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L10197",
+      "source_location": "L10217",
       "weight": 1.0
     },
     {
@@ -61782,7 +61782,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L9813",
+      "source_location": "L9833",
       "weight": 1.0
     },
     {
@@ -61794,7 +61794,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L9942",
+      "source_location": "L9962",
       "weight": 1.0
     },
     {
@@ -61806,7 +61806,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L9945",
+      "source_location": "L9965",
       "weight": 1.0
     },
     {
@@ -61818,7 +61818,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L9935",
+      "source_location": "L9955",
       "weight": 1.0
     },
     {
@@ -61830,7 +61830,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L6231",
+      "source_location": "L6251",
       "weight": 1.0
     },
     {
@@ -61842,7 +61842,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L9174",
+      "source_location": "L9194",
       "weight": 1.0
     },
     {
@@ -61854,7 +61854,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L9223",
+      "source_location": "L9243",
       "weight": 1.0
     },
     {
@@ -61866,7 +61866,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L9263",
+      "source_location": "L9283",
       "weight": 1.0
     },
     {
@@ -61878,7 +61878,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L9288",
+      "source_location": "L9308",
       "weight": 1.0
     },
     {
@@ -61890,7 +61890,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L10437",
+      "source_location": "L10457",
       "weight": 1.0
     },
     {
@@ -61902,7 +61902,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L10494",
+      "source_location": "L10514",
       "weight": 1.0
     },
     {
@@ -61914,7 +61914,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L10526",
+      "source_location": "L10546",
       "weight": 1.0
     },
     {
@@ -61926,7 +61926,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L10531",
+      "source_location": "L10551",
       "weight": 1.0
     },
     {
@@ -61938,7 +61938,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L4399",
+      "source_location": "L4419",
       "weight": 1.0
     },
     {
@@ -61950,7 +61950,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L4408",
+      "source_location": "L4428",
       "weight": 1.0
     },
     {
@@ -61962,24 +61962,12 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L4464",
+      "source_location": "L4484",
       "weight": 1.0
     },
     {
       "source": "sources_redmibudsmac_resources_binauralbg_js_webgl_backgrounds_initmorphslider",
       "target": "sources_redmibudsmac_resources_binauralbg_js_webgl_backgrounds_initlinewaves_resize",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L4480",
-      "weight": 1.0
-    },
-    {
-      "source": "sources_redmibudsmac_resources_binauralbg_js_webgl_backgrounds_initmorphslider",
-      "target": "sources_redmibudsmac_resources_binauralbg_js_webgl_backgrounds_requestanimationframe",
       "relation": "calls",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -61991,6 +61979,18 @@
     },
     {
       "source": "sources_redmibudsmac_resources_binauralbg_js_webgl_backgrounds_initmorphslider",
+      "target": "sources_redmibudsmac_resources_binauralbg_js_webgl_backgrounds_requestanimationframe",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
+      "source_location": "L4520",
+      "weight": 1.0
+    },
+    {
+      "source": "sources_redmibudsmac_resources_binauralbg_js_webgl_backgrounds_initmorphslider",
       "target": "sources_redmibudsmac_resources_binauralbg_js_webgl_backgrounds_easepower2inout",
       "relation": "calls",
       "_origin": "ast",
@@ -61998,7 +61998,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L4524",
+      "source_location": "L4544",
       "weight": 1.0
     },
     {
@@ -62010,7 +62010,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L4542",
+      "source_location": "L4562",
       "weight": 1.0
     },
     {
@@ -62022,7 +62022,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L6473",
+      "source_location": "L6493",
       "weight": 1.0
     },
     {
@@ -62034,7 +62034,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L6497",
+      "source_location": "L6517",
       "weight": 1.0
     },
     {
@@ -62046,7 +62046,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L6512",
+      "source_location": "L6532",
       "weight": 1.0
     },
     {
@@ -62058,7 +62058,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L6554",
+      "source_location": "L6574",
       "weight": 1.0
     },
     {
@@ -62070,7 +62070,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L6578",
+      "source_location": "L6598",
       "weight": 1.0
     },
     {
@@ -62082,7 +62082,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L6296",
+      "source_location": "L6316",
       "weight": 1.0
     },
     {
@@ -62154,7 +62154,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L8972",
+      "source_location": "L8992",
       "weight": 1.0
     },
     {
@@ -62166,7 +62166,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L9049",
+      "source_location": "L9069",
       "weight": 1.0
     },
     {
@@ -62178,7 +62178,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L9059",
+      "source_location": "L9079",
       "weight": 1.0
     },
     {
@@ -62190,7 +62190,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L5103",
+      "source_location": "L5123",
       "weight": 1.0
     },
     {
@@ -62202,7 +62202,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L5120",
+      "source_location": "L5140",
       "weight": 1.0
     },
     {
@@ -62214,7 +62214,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L5152",
+      "source_location": "L5172",
       "weight": 1.0
     },
     {
@@ -62226,7 +62226,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L5158",
+      "source_location": "L5178",
       "weight": 1.0
     },
     {
@@ -62238,7 +62238,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L5179",
+      "source_location": "L5199",
       "weight": 1.0
     },
     {
@@ -62298,7 +62298,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L6696",
+      "source_location": "L6716",
       "weight": 1.0
     },
     {
@@ -62310,7 +62310,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L6743",
+      "source_location": "L6763",
       "weight": 1.0
     },
     {
@@ -62322,7 +62322,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L6749",
+      "source_location": "L6769",
       "weight": 1.0
     },
     {
@@ -62334,7 +62334,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L6770",
+      "source_location": "L6790",
       "weight": 1.0
     },
     {
@@ -62346,7 +62346,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L6886",
+      "source_location": "L6906",
       "weight": 1.0
     },
     {
@@ -62358,7 +62358,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L6923",
+      "source_location": "L6943",
       "weight": 1.0
     },
     {
@@ -62370,7 +62370,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L6929",
+      "source_location": "L6949",
       "weight": 1.0
     },
     {
@@ -62382,7 +62382,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L6950",
+      "source_location": "L6970",
       "weight": 1.0
     },
     {
@@ -62394,7 +62394,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L8386",
+      "source_location": "L8406",
       "weight": 1.0
     },
     {
@@ -62406,7 +62406,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L8432",
+      "source_location": "L8452",
       "weight": 1.0
     },
     {
@@ -62418,7 +62418,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L8486",
+      "source_location": "L8506",
       "weight": 1.0
     },
     {
@@ -62430,7 +62430,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L8489",
+      "source_location": "L8509",
       "weight": 1.0
     },
     {
@@ -62442,7 +62442,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L8468",
+      "source_location": "L8488",
       "weight": 1.0
     },
     {
@@ -62454,7 +62454,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L8531",
+      "source_location": "L8551",
       "weight": 1.0
     },
     {
@@ -62466,7 +62466,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L8656",
+      "source_location": "L8676",
       "weight": 1.0
     },
     {
@@ -62478,7 +62478,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L8710",
+      "source_location": "L8730",
       "weight": 1.0
     },
     {
@@ -62490,7 +62490,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L8724",
+      "source_location": "L8744",
       "weight": 1.0
     },
     {
@@ -62502,7 +62502,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L8742",
+      "source_location": "L8762",
       "weight": 1.0
     },
     {
@@ -62574,7 +62574,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L8206",
+      "source_location": "L8226",
       "weight": 1.0
     },
     {
@@ -62586,7 +62586,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L8244",
+      "source_location": "L8264",
       "weight": 1.0
     },
     {
@@ -62598,7 +62598,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L8249",
+      "source_location": "L8269",
       "weight": 1.0
     },
     {
@@ -62610,7 +62610,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L8260",
+      "source_location": "L8280",
       "weight": 1.0
     },
     {
@@ -62730,7 +62730,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L3517",
+      "source_location": "L3537",
       "weight": 1.0
     },
     {
@@ -62742,7 +62742,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L3545",
+      "source_location": "L3565",
       "weight": 1.0
     },
     {
@@ -62754,7 +62754,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L3585",
+      "source_location": "L3605",
       "weight": 1.0
     },
     {
@@ -62766,7 +62766,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L3616",
+      "source_location": "L3636",
       "weight": 1.0
     },
     {
@@ -62778,7 +62778,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L3299",
+      "source_location": "L3319",
       "weight": 1.0
     },
     {
@@ -62790,7 +62790,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L3307",
+      "source_location": "L3327",
       "weight": 1.0
     },
     {
@@ -62802,7 +62802,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L3370",
+      "source_location": "L3390",
       "weight": 1.0
     },
     {
@@ -62814,7 +62814,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L3397",
+      "source_location": "L3417",
       "weight": 1.0
     },
     {
@@ -63690,7 +63690,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L3635",
+      "source_location": "L3655",
       "weight": 1.0
     },
     {
@@ -63702,7 +63702,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L7456",
+      "source_location": "L7476",
       "weight": 1.0
     },
     {
@@ -63714,7 +63714,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L7495",
+      "source_location": "L7515",
       "weight": 1.0
     },
     {
@@ -63726,7 +63726,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L7143",
+      "source_location": "L7163",
       "weight": 1.0
     },
     {
@@ -63738,7 +63738,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L7150",
+      "source_location": "L7170",
       "weight": 1.0
     },
     {
@@ -63750,7 +63750,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L9334",
+      "source_location": "L9354",
       "weight": 1.0
     },
     {
@@ -63762,7 +63762,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L9339",
+      "source_location": "L9359",
       "weight": 1.0
     },
     {
@@ -63774,7 +63774,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L9977",
+      "source_location": "L9997",
       "weight": 1.0
     },
     {
@@ -63786,7 +63786,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L5219",
+      "source_location": "L5239",
       "weight": 1.0
     },
     {
@@ -75282,7 +75282,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L10273",
+      "source_location": "L10293",
       "weight": 1.0
     },
     {
@@ -75293,7 +75293,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L10290",
+      "source_location": "L10310",
       "weight": 1.0
     },
     {
@@ -75304,7 +75304,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L10426",
+      "source_location": "L10446",
       "weight": 1.0
     },
     {
@@ -75315,7 +75315,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L10539",
+      "source_location": "L10559",
       "weight": 1.0
     },
     {
@@ -75458,7 +75458,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L3184",
+      "source_location": "L3204",
       "weight": 1.0
     },
     {
@@ -75480,7 +75480,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L3408",
+      "source_location": "L3428",
       "weight": 1.0
     },
     {
@@ -75502,7 +75502,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L3626",
+      "source_location": "L3646",
       "weight": 1.0
     },
     {
@@ -75513,7 +75513,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L3804",
+      "source_location": "L3824",
       "weight": 1.0
     },
     {
@@ -75546,7 +75546,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L4172",
+      "source_location": "L4192",
       "weight": 1.0
     },
     {
@@ -75557,7 +75557,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L4174",
+      "source_location": "L4194",
       "weight": 1.0
     },
     {
@@ -75568,7 +75568,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L4352",
+      "source_location": "L4372",
       "weight": 1.0
     },
     {
@@ -75579,7 +75579,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L4359",
+      "source_location": "L4379",
       "weight": 1.0
     },
     {
@@ -75590,7 +75590,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L4377",
+      "source_location": "L4397",
       "weight": 1.0
     },
     {
@@ -75601,7 +75601,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L4381",
+      "source_location": "L4401",
       "weight": 1.0
     },
     {
@@ -75612,7 +75612,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L4556",
+      "source_location": "L4576",
       "weight": 1.0
     },
     {
@@ -75634,7 +75634,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L4719",
+      "source_location": "L4739",
       "weight": 1.0
     },
     {
@@ -75645,7 +75645,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L4865",
+      "source_location": "L4885",
       "weight": 1.0
     },
     {
@@ -75667,7 +75667,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L5024",
+      "source_location": "L5044",
       "weight": 1.0
     },
     {
@@ -75678,7 +75678,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L5190",
+      "source_location": "L5210",
       "weight": 1.0
     },
     {
@@ -75733,7 +75733,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L6249",
+      "source_location": "L6269",
       "weight": 1.0
     },
     {
@@ -75744,7 +75744,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L6592",
+      "source_location": "L6612",
       "weight": 1.0
     },
     {
@@ -75755,7 +75755,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L6780",
+      "source_location": "L6800",
       "weight": 1.0
     },
     {
@@ -75766,7 +75766,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L6960",
+      "source_location": "L6980",
       "weight": 1.0
     },
     {
@@ -75777,7 +75777,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L7122",
+      "source_location": "L7142",
       "weight": 1.0
     },
     {
@@ -75788,7 +75788,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L7354",
+      "source_location": "L7374",
       "weight": 1.0
     },
     {
@@ -75799,7 +75799,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L7677",
+      "source_location": "L7697",
       "weight": 1.0
     },
     {
@@ -75821,7 +75821,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L8106",
+      "source_location": "L8126",
       "weight": 1.0
     },
     {
@@ -75832,7 +75832,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L8273",
+      "source_location": "L8293",
       "weight": 1.0
     },
     {
@@ -75843,7 +75843,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L8506",
+      "source_location": "L8526",
       "weight": 1.0
     },
     {
@@ -75854,7 +75854,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L8760",
+      "source_location": "L8780",
       "weight": 1.0
     },
     {
@@ -75865,7 +75865,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L9073",
+      "source_location": "L9093",
       "weight": 1.0
     },
     {
@@ -75876,7 +75876,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L9306",
+      "source_location": "L9326",
       "weight": 1.0
     },
     {
@@ -75887,7 +75887,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L9803",
+      "source_location": "L9823",
       "weight": 1.0
     },
     {
@@ -75898,7 +75898,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L9959",
+      "source_location": "L9979",
       "weight": 1.0
     },
     {
@@ -75920,7 +75920,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L7136",
+      "source_location": "L7156",
       "weight": 1.0
     },
     {
@@ -75931,7 +75931,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L7145",
+      "source_location": "L7165",
       "weight": 1.0
     },
     {
@@ -75942,7 +75942,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L7898",
+      "source_location": "L7918",
       "weight": 1.0
     },
     {
@@ -75953,7 +75953,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L9898",
+      "source_location": "L9918",
       "weight": 1.0
     },
     {
@@ -75964,7 +75964,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L9908",
+      "source_location": "L9928",
       "weight": 1.0
     },
     {
@@ -75975,7 +75975,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L9933",
+      "source_location": "L9953",
       "weight": 1.0
     },
     {
@@ -75986,7 +75986,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L6258",
+      "source_location": "L6278",
       "weight": 1.0
     },
     {
@@ -75997,7 +75997,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L6280",
+      "source_location": "L6300",
       "weight": 1.0
     },
     {
@@ -76019,7 +76019,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L8293",
+      "source_location": "L8313",
       "weight": 1.0
     },
     {
@@ -76030,7 +76030,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L8401",
+      "source_location": "L8421",
       "weight": 1.0
     },
     {
@@ -76041,7 +76041,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L8412",
+      "source_location": "L8432",
       "weight": 1.0
     },
     {
@@ -76052,7 +76052,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L8445",
+      "source_location": "L8465",
       "weight": 1.0
     },
     {
@@ -76063,7 +76063,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L8466",
+      "source_location": "L8486",
       "weight": 1.0
     },
     {
@@ -98349,7 +98349,7 @@
       "confidence_score": 0.85,
       "context": "argument",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L10182",
+      "source_location": "L10202",
       "weight": 1.0
     },
     {
@@ -98361,7 +98361,7 @@
       "confidence_score": 0.85,
       "context": "argument",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L10187",
+      "source_location": "L10207",
       "weight": 1.0
     },
     {
@@ -98373,7 +98373,7 @@
       "confidence_score": 0.85,
       "context": "argument",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L10190",
+      "source_location": "L10210",
       "weight": 1.0
     },
     {
@@ -98385,7 +98385,7 @@
       "confidence_score": 0.85,
       "context": "argument",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L10215",
+      "source_location": "L10235",
       "weight": 1.0
     },
     {
@@ -98397,7 +98397,7 @@
       "confidence_score": 0.85,
       "context": "argument",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L9904",
+      "source_location": "L9924",
       "weight": 1.0
     },
     {
@@ -98409,7 +98409,7 @@
       "confidence_score": 0.85,
       "context": "argument",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L9928",
+      "source_location": "L9948",
       "weight": 1.0
     },
     {
@@ -98421,7 +98421,7 @@
       "confidence_score": 0.85,
       "context": "argument",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L9929",
+      "source_location": "L9949",
       "weight": 1.0
     },
     {
@@ -98433,7 +98433,7 @@
       "confidence_score": 0.85,
       "context": "argument",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L9942",
+      "source_location": "L9962",
       "weight": 1.0
     },
     {
@@ -98445,7 +98445,7 @@
       "confidence_score": 0.85,
       "context": "argument",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L9935",
+      "source_location": "L9955",
       "weight": 1.0
     },
     {
@@ -98469,7 +98469,7 @@
       "confidence_score": 0.85,
       "context": "argument",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L8452",
+      "source_location": "L8472",
       "weight": 1.0
     },
     {
@@ -98481,7 +98481,7 @@
       "confidence_score": 0.85,
       "context": "argument",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L8457",
+      "source_location": "L8477",
       "weight": 1.0
     },
     {
@@ -98493,7 +98493,7 @@
       "confidence_score": 0.85,
       "context": "argument",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L8460",
+      "source_location": "L8480",
       "weight": 1.0
     },
     {
@@ -98505,7 +98505,7 @@
       "confidence_score": 0.85,
       "context": "argument",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L8486",
+      "source_location": "L8506",
       "weight": 1.0
     },
     {
@@ -98517,7 +98517,7 @@
       "confidence_score": 0.85,
       "context": "argument",
       "source_file": "Sources/RedmiBudsMac/Resources/BinauralBg/js/webgl-backgrounds.js",
-      "source_location": "L8468",
+      "source_location": "L8488",
       "weight": 1.0
     },
     {
@@ -99266,5 +99266,5 @@
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "471c8e3dbf4da608059de816afd87f98dd322102"
+  "built_at_commit": "9a90b9a0554e11bb36a0dfad15edbcedd4bf7c62"
 }
