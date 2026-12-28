@@ -4,13 +4,17 @@ import SwiftUI
 @MainActor
 final class RedmiBudsAppDelegate: NSObject, NSApplicationDelegate {
     weak var manager: BudsManager?
+    var openMainWindowAction: (() -> Void)?
     private var observers: [NSObjectProtocol] = []
+    private var hasPresentedInitially = false
+    private var isTerminating = false
 
     func applicationWillFinishLaunching(_ notification: Notification) {
         guard Self.isRunningFromApplications() else {
             NSApp.terminate(nil)
             exit(0)
         }
+        NSApp.setActivationPolicy(.regular)
         ProcessInfo.processInfo.automaticTerminationSupportEnabled = true
     }
 
@@ -24,7 +28,7 @@ final class RedmiBudsAppDelegate: NSObject, NSApplicationDelegate {
         ) { [weak self] note in
             let closedID = (note.object as? NSWindow).map(ObjectIdentifier.init)
             MainActor.assumeIsolated {
-                guard self != nil, let closedID,
+                guard let self, let closedID,
                       let closedWindow = NSApp.windows.first(where: { ObjectIdentifier($0) == closedID }),
                       Self.isPrimaryAppWindow(closedWindow) else { return }
                 DispatchQueue.main.async {
@@ -32,6 +36,7 @@ final class RedmiBudsAppDelegate: NSObject, NSApplicationDelegate {
                         ObjectIdentifier(win) != closedID && Self.isPrimaryAppWindow(win) && (win.isVisible || win.isMiniaturized)
                     }
                     if !hasRemainingPrimaryWindow {
+                        self.isTerminating = true
                         NSApp.terminate(nil)
                     }
                 }
@@ -52,6 +57,22 @@ final class RedmiBudsAppDelegate: NSObject, NSApplicationDelegate {
                 }
             })
         }
+
+        DispatchQueue.main.async { [weak self] in
+            self?.presentInitialPanelIfNeeded()
+        }
+        DispatchQueue.main.asyncAfter(deadline: .now() + 0.25) { [weak self] in
+            guard let self, !self.isTerminating else { return }
+            let hasVisibleMainWindow = NSApp.windows.contains { Self.isPrimaryAppWindow($0) && $0.isVisible }
+            if !hasVisibleMainWindow || !self.hasPresentedInitially {
+                self.showMainPanel(forceFocus: true)
+            }
+        }
+    }
+
+    func applicationShouldHandleReopen(_ sender: NSApplication, hasVisibleWindows flag: Bool) -> Bool {
+        showMainPanel(forceFocus: true)
+        return true
     }
 
     func applicationShouldTerminateAfterLastWindowClosed(_ sender: NSApplication) -> Bool {
@@ -59,12 +80,57 @@ final class RedmiBudsAppDelegate: NSObject, NSApplicationDelegate {
     }
 
     func applicationWillTerminate(_ notification: Notification) {
+        isTerminating = true
         let nc = NotificationCenter.default
         for obs in observers {
             nc.removeObserver(obs)
         }
         observers.removeAll()
         manager?.disconnectBluetooth()
+    }
+
+    func presentInitialPanelIfNeeded() {
+        guard !hasPresentedInitially, !isTerminating else { return }
+        showMainPanel(forceFocus: true)
+        if NSApp.windows.contains(where: { Self.isPrimaryAppWindow($0) && $0.isVisible }) {
+            hasPresentedInitially = true
+        }
+    }
+
+    func showMainPanel(forceFocus: Bool = true) {
+        guard !isTerminating else { return }
+        NSApp.setActivationPolicy(.regular)
+        if NSApp.isHidden {
+            NSApp.unhide(nil)
+        }
+
+        if let window = NSApp.windows.first(where: Self.isPrimaryAppWindow) {
+            if window.isMiniaturized {
+                window.deminiaturize(nil)
+            }
+            window.makeKeyAndOrderFront(nil)
+            if forceFocus {
+                window.orderFrontRegardless()
+            }
+        } else {
+            openMainWindowAction?()
+            DispatchQueue.main.async { [weak self] in
+                guard let self, !self.isTerminating,
+                      let window = NSApp.windows.first(where: Self.isPrimaryAppWindow) else { return }
+                if window.isMiniaturized {
+                    window.deminiaturize(nil)
+                }
+                window.makeKeyAndOrderFront(nil)
+                if forceFocus {
+                    window.orderFrontRegardless()
+                }
+            }
+        }
+
+        if forceFocus {
+            NSApp.activate(ignoringOtherApps: true)
+        }
+        syncPowerMode()
     }
 
     private func syncPowerMode() {
@@ -85,10 +151,11 @@ final class RedmiBudsAppDelegate: NSObject, NSApplicationDelegate {
 
     private static func isPrimaryAppWindow(_ window: NSWindow) -> Bool {
         let className = String(describing: type(of: window))
-        return window.level == .normal
-            && window.styleMask.contains(.closable)
-            && !className.contains("MenuBarExtra")
-            && !className.contains("StatusBar")
+        if className.contains("MenuBarExtra") || className.contains("StatusBar") {
+            return false
+        }
+        return window.identifier?.rawValue == "main"
+            || (window.level == .normal && window.styleMask.contains(.closable))
     }
 }
 
@@ -99,14 +166,21 @@ struct RedmiBudsMacApp: App {
     @Environment(\.openWindow) private var openWindow
 
     var body: some Scene {
-        WindowGroup("Redmi Buds 6 Play", id: "main") {
+        Window("Redmi Buds 6 Play", id: "main") {
             ContentView(manager: manager)
                 .onAppear {
                     appDelegate.manager = manager
+                    appDelegate.openMainWindowAction = { [openWindow] in
+                        openWindow(id: "main")
+                    }
+                    DispatchQueue.main.async {
+                        appDelegate.presentInitialPanelIfNeeded()
+                    }
                 }
         }
         .windowStyle(.hiddenTitleBar)
         .defaultSize(width: 820, height: 640)
+        .defaultPosition(.center)
 
         MenuBarExtra {
             VStack(alignment: .leading, spacing: 6) {
@@ -142,8 +216,8 @@ struct RedmiBudsMacApp: App {
                 Divider()
 
                 Button("Abrir Painel Completo") {
-                    NSApp.activate(ignoringOtherApps: true)
                     openWindow(id: "main")
+                    appDelegate.showMainPanel(forceFocus: true)
                 }
                 Button("Sair") {
                     NSApp.terminate(nil)

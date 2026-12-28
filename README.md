@@ -56,7 +56,7 @@ RedmiBudsMac/
 │   ├── compile_and_run.sh                         # Mata instâncias, empacota e inicia o .app
 │   └── package_app.sh                             # Compila, gera Info.plist, copia Resources e assina
 ├── Sources/RedmiBudsMac/
-│   ├── RedmiBudsMacApp.swift                      # Entrypoint (@main), WindowGroup e MenuBarExtra
+│   ├── RedmiBudsMacApp.swift                      # Entrypoint (@main), Window única e MenuBarExtra
 │   ├── ContentView.swift                          # Shell principal, Sidebar, 5 abas e cards Liquid Glass
 │   ├── GlassTheme.swift                           # Paleta BinauralPalette e modifier .liquidGlassCard
 │   ├── BudsManager.swift                          # Gerenciador Bluetooth SPP/RFCOMM e estado reativo

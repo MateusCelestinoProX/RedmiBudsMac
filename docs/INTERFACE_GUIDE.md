@@ -8,10 +8,11 @@ Este documento descreve **ponta a ponta** toda a interface gráfica do `RedmiBud
 
 O ponto de entrada `@main struct RedmiBudsMacApp` instancia um único `@StateObject private var manager = BudsManager()` compartilhado entre duas cenas SwiftUI:
 
-### 1.1 `WindowGroup("Redmi Buds 6 Play", id: "main")`
+### 1.1 `Window("Redmi Buds 6 Play", id: "main")`
+- Cena de janela única (`LSUIElement = false`), aberta e focada imediatamente ao iniciar ou reabrir o app.
 - Renderiza `ContentView(manager: manager)`.
 - Estilo de janela: `.windowStyle(.hiddenTitleBar)`.
-- Tamanho inicial padrão: `820 × 640 pt` (mínimo `820 × 640 pt`).
+- Tamanho inicial padrão: `820 × 640 pt` (mínimo `820 × 640 pt`), centralizada.
 - Tema de cor fixo: `.preferredColorScheme(.dark)`.
 
 ### 1.2 `MenuBarExtra`
