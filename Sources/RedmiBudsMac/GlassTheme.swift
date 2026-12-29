@@ -70,6 +70,42 @@ struct LiquidGlassCardModifier: ViewModifier {
     }
 }
 
+struct KeyboardFocusRingModifier: ViewModifier {
+    var isFocused: Bool
+    var isEditing: Bool = false
+    var cornerRadius: CGFloat = 12
+
+    func body(content: Content) -> some View {
+        content
+            .overlay {
+                if isFocused || isEditing {
+                    RoundedRectangle(cornerRadius: cornerRadius, style: .continuous)
+                        .strokeBorder(
+                            isEditing ? BinauralPalette.accentRed : Color.white.opacity(0.88),
+                            lineWidth: isEditing ? 2.2 : 2.0
+                        )
+                        .padding(-2)
+                }
+            }
+            .shadow(
+                color: (isFocused || isEditing)
+                    ? BinauralPalette.accentRed.opacity(isEditing ? 0.55 : 0.30)
+                    : .clear,
+                radius: isEditing ? 12 : 8,
+                x: 0,
+                y: 0
+            )
+            .shadow(
+                color: (isFocused || isEditing) ? Color.black.opacity(0.35) : .clear,
+                radius: 6,
+                x: 0,
+                y: 3
+            )
+            .animation(.easeOut(duration: 0.12), value: isFocused)
+            .animation(.easeOut(duration: 0.12), value: isEditing)
+    }
+}
+
 extension View {
     func liquidGlassPanel(cornerRadius: CGFloat = 16, isSelected: Bool = false) -> some View {
         modifier(LiquidGlassCardModifier(cornerRadius: cornerRadius, isSelected: isSelected, useMaterial: true))
@@ -77,5 +113,20 @@ extension View {
 
     func liquidGlassCard(cornerRadius: CGFloat = 16, isSelected: Bool = false) -> some View {
         modifier(LiquidGlassCardModifier(cornerRadius: cornerRadius, isSelected: isSelected, useMaterial: false))
+    }
+
+    func keyboardFocusRing(isFocused: Bool, isEditing: Bool = false, cornerRadius: CGFloat = 12) -> some View {
+        modifier(KeyboardFocusRingModifier(isFocused: isFocused, isEditing: isEditing, cornerRadius: cornerRadius))
+    }
+
+    func navFrame(_ id: String) -> some View {
+        background(
+            GeometryReader { geo in
+                Color.clear.preference(
+                    key: NavFramesPreferenceKey.self,
+                    value: [id: geo.frame(in: .named("navSpace"))]
+                )
+            }
+        )
     }
 }

@@ -30,9 +30,9 @@
     "semantic_hash": ""
   },
   "Sources/RedmiBudsMac/ContentView.swift": {
-    "mtime": 1797463935.6861167,
-    "seen": 1797463949.472113,
-    "ast_hash": "d5044cb2d3884063396268ee1e21da7b",
+    "mtime": 1798502710.9866092,
+    "seen": 1798502840.335635,
+    "ast_hash": "8337571de40df5595b8336bc6badf560",
     "semantic_hash": ""
   },
   "Sources/RedmiBudsMac/RCSPProtocol.swift": {
@@ -48,9 +48,9 @@
     "semantic_hash": ""
   },
   "Sources/RedmiBudsMac/GlassTheme.swift": {
-    "mtime": 1796592000.068573,
-    "seen": 1796592125.957252,
-    "ast_hash": "661a4932712cee3f705e4bfedd6c9cf4",
+    "mtime": 1798502475.2651865,
+    "seen": 1798502840.335639,
+    "ast_hash": "1956854c1a4f7d347fae96491feb0513",
     "semantic_hash": ""
   },
   "Sources/RedmiBudsMac/ShaderBackground.swift": {
@@ -480,9 +480,9 @@
     "semantic_hash": ""
   },
   "README.md": {
-    "mtime": 1798494668.2180421,
-    "seen": 1798494740.549351,
-    "ast_hash": "a39aa1556f3cd914c3fdf5195d51bbb0",
+    "mtime": 1798502711.2713895,
+    "seen": 1798502840.335663,
+    "ast_hash": "18b6f0d9257830be0434346c9567038d",
     "semantic_hash": ""
   },
   "docs/ARCHITECTURE_AND_PROTOCOL.md": {
@@ -492,9 +492,15 @@
     "semantic_hash": ""
   },
   "docs/INTERFACE_GUIDE.md": {
-    "mtime": 1798494655.3359158,
-    "seen": 1798494740.549361,
-    "ast_hash": "cd19f932acc8b913cd3a2a54f3b9fc13",
+    "mtime": 1798503520.1668508,
+    "seen": 1798503579.679745,
+    "ast_hash": "ef75e25ac95de7d9dbcaebad11c5310d",
+    "semantic_hash": ""
+  },
+  "Sources/RedmiBudsMac/KeyboardNavigation.swift": {
+    "mtime": 1798503455.430981,
+    "seen": 1798503579.679716,
+    "ast_hash": "45cdccccc29d6a9e0000cf3b258bf670",
     "semantic_hash": ""
   }
 }

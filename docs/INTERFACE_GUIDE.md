@@ -145,4 +145,23 @@ Interface nativa equivalente ao modal **Shaders & Backgrounds** do Binaural Pro:
 ### 4.6 Rodapé (`footerInfo`)
 Exibe permanentemente na base da área de detalhes:
 - À esquerda: `Firmware: X • MAC: XX:XX:XX:XX:XX:XX`
-- À direita: último evento registrado em `manager.lastLog` (em vermelho `accentRed`).
+- À direita: quando a navegação por teclado está ativa, exibe o guia contextual (`↑↓←→ navegar • Enter confirmar • Esc voltar` ou `↑↓←→ escolher • Enter salvar • Esc cancelar` na edição inline de gesto); fora do modo teclado, exibe o último evento de `manager.lastLog` (em vermelho `accentRed`).
+
+---
+
+## 5. Navegação por Teclado Estilo Binaural Pro (`KeyboardNavigation.swift`)
+
+Sistema completo de navegação espacial via `NSEvent.addLocalMonitorForEvents` (sem conflito com atalhos `⌘/⌃/⌥` do macOS/Thor e sem beep nativo):
+
+### 5.1 Controles Principais
+| Tecla | Comportamento |
+| :--- | :--- |
+| **`↑ ↓ ← →`** | Navegação espacial entre **Sidebar** (`↑ / ↓` já trocam a aba imediatamente; `→` entra no conteúdo em foco), **Header**, **Visão Geral**, **Efeitos Sonoros**, **Gestos (4×2)**, **Configurações** e **Backgrounds** (grade adaptativa 2D via `NavFramesPreferenceKey` com fallback por colunas reais para itens off-screen no `LazyVGrid`). |
+| **`← / →` em sliders** | Ajusta **Blur** (`0–25 px`), **Escurecimento** (`0–90%`) e **Rotação** (`5–200s`). Com **`Shift`**, passo `5×`. |
+| **`Tab`** | Alterna imediatamente o foco entre a **Sidebar** e a área de detalhes ativa. |
+| **`Enter`** | Ativação contextual: troca aba (ou entra no conteúdo se já estiver nela), `Conectar/Desconectar`, atalhos do `Resumo Rápido`, aplica EQ, entra/confirma **edição inline de gesto** (envia 1 único pacote RCSP ao salvar), alterna toggles, aplica background ou salta da busca para o 1º card filtrado. |
+| **`Esc`** | Hierarquia segura (nunca fecha o app): (1) cancela edição inline de gesto sem gravar no fone; (2) na busca de Backgrounds, 1º `Esc` limpa texto e 2º `Esc` move foco para a grade; (3) limpa busca ativa; (4) retorna foco para a aba ativa na Sidebar; (5) volta para `Visão Geral` e, por fim, limpa o anel de foco. |
+
+### 5.2 Destaque Visual (`.keyboardFocusRing`)
+- Espelha o `.kbd-focus` do **Binaural Pro**: borda branca `2 pt` + glow externo `accentRed` quando navegado por teclado (`2.2 pt` vermelho intenso em modo edição de gesto).
+- Clicar com o mouse (`leftMouseDown`) desativa o anel imediatamente e cancela edição inline pendente.

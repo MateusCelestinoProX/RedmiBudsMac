@@ -22,6 +22,8 @@ enum BudsTab: String, CaseIterable, Identifiable {
 
 struct ContentView: View {
     @ObservedObject var manager: BudsManager
+    @StateObject private var nav = KeyboardNavController()
+    @FocusState private var isSearchFieldFocused: Bool
     @State private var selectedTab: BudsTab = .overview
 
     @AppStorage("binaural_wallpaper_category") private var backgroundId: String = "strands"
@@ -39,45 +41,122 @@ struct ContentView: View {
         BinauralBackgroundCatalog.item(for: backgroundId)
     }
 
-    var body: some View {
-        ZStack {
-            ShaderBackgroundView(
-                categoryId: backgroundId,
-                blur: bgBlur,
-                dim: bgDim,
-                speedSec: bgSpeedSec,
-                cycleTrigger: cycleTrigger
-            ) { _, _ in }
-            .ignoresSafeArea()
+    private var filteredBackgroundItems: [BinauralBackgroundItem] {
+        let query = bgSearchQuery.trimmingCharacters(in: .whitespacesAndNewlines).lowercased()
+        if query.isEmpty {
+            return BinauralBackgroundCatalog.items(in: activeBgCategoryTab)
+        }
+        return BinauralBackgroundCatalog.all.filter {
+            $0.name.lowercased().contains(query)
+                || $0.id.lowercased().contains(query)
+                || $0.desc.lowercased().contains(query)
+        }
+    }
 
-            HStack(spacing: 14) {
-                SidebarView(selectedTab: $selectedTab)
-                detailView
+    var body: some View {
+        ScrollViewReader { scrollProxy in
+            ZStack {
+                ShaderBackgroundView(
+                    categoryId: backgroundId,
+                    blur: bgBlur,
+                    dim: bgDim,
+                    speedSec: bgSpeedSec,
+                    cycleTrigger: cycleTrigger
+                ) { _, _ in }
+                .ignoresSafeArea()
+
+                HStack(spacing: 14) {
+                    SidebarView(selectedTab: $selectedTab, nav: nav)
+                    detailView
+                }
+                .padding(16)
             }
-            .padding(16)
-        }
-        .preferredColorScheme(.dark)
-        .frame(minWidth: 820, minHeight: 640)
-        .onAppear {
-            randomizeShader()
-        }
-        .onReceive(shaderRotationTimer) { _ in
-            randomizeShader()
+            .coordinateSpace(name: "navSpace")
+            .onPreferenceChange(NavFramesPreferenceKey.self) { frames in
+                MainActor.assumeIsolated {
+                    nav.itemFrames = frames
+                }
+            }
+            .preferredColorScheme(.dark)
+            .frame(minWidth: 820, minHeight: 640)
+            .onAppear {
+                randomizeShader()
+                nav.contextProvider = {
+                    NavContext(
+                        selectedTab: selectedTab,
+                        manager: manager,
+                        activeBgCategoryTab: activeBgCategoryTab,
+                        bgSearchQuery: bgSearchQuery,
+                        backgroundId: backgroundId,
+                        filteredBgItems: filteredBackgroundItems,
+                        bgBlur: bgBlur,
+                        bgDim: bgDim,
+                        bgSpeedSec: bgSpeedSec,
+                        selectTab: { tab in
+                            withAnimation(.easeOut(duration: 0.14)) {
+                                selectedTab = tab
+                            }
+                            if tab != .atmosphere {
+                                isSearchFieldFocused = false
+                            }
+                        },
+                        focusSearchField: { focused in
+                            isSearchFieldFocused = focused
+                        },
+                        setSearchQuery: { query in
+                            bgSearchQuery = query
+                        },
+                        setBgCategoryTab: { cat in
+                            activeBgCategoryTab = cat
+                        },
+                        selectBackground: { id in
+                            backgroundId = id
+                            cycleTrigger += 1
+                        },
+                        advanceBackground: advanceBackground,
+                        randomizeBackground: randomizeBackground,
+                        adjustBlur: { bgBlur = $0 },
+                        adjustDim: { bgDim = $0 },
+                        adjustSpeed: { bgSpeedSec = $0 },
+                        scrollTo: { id in
+                            withAnimation(.easeOut(duration: 0.12)) {
+                                scrollProxy.scrollTo(id, anchor: .center)
+                            }
+                        }
+                    )
+                }
+                nav.startMonitoring()
+            }
+            .onDisappear {
+                nav.stopMonitoring()
+            }
+            .onReceive(shaderRotationTimer) { _ in
+                randomizeShader()
+            }
+            .onChange(of: isSearchFieldFocused) { _, focused in
+                if focused {
+                    nav.focusedId = NavFocusID.bgSearch
+                }
+            }
         }
     }
 
     private var detailView: some View {
         ScrollView {
             VStack(alignment: .leading, spacing: 16) {
-                HeaderCardView(manager: manager)
+                HeaderCardView(manager: manager, nav: nav)
 
                 switch selectedTab {
                 case .overview:
-                    OverviewSectionView(manager: manager)
+                    OverviewSectionView(manager: manager, nav: nav) { targetTab in
+                        withAnimation(.easeOut(duration: 0.14)) {
+                            selectedTab = targetTab
+                        }
+                    }
                 case .sound:
-                    EqSectionView(manager: manager)
+                    EqSectionView(manager: manager, nav: nav)
                 case .gestures:
-                    GesturesSectionView(manager: manager)
+                    GesturesSectionView(manager: manager, nav: nav)
                 case .atmosphere:
                     AtmosphereSectionView(
                         backgroundId: $backgroundId,
@@ -87,14 +166,16 @@ struct ContentView: View {
                         activeBgCategoryTab: $activeBgCategoryTab,
                         bgSearchQuery: $bgSearchQuery,
                         cycleTrigger: $cycleTrigger,
+                        nav: nav,
+                        isSearchFieldFocused: $isSearchFieldFocused,
                         onAdvance: advanceBackground,
                         onRandomize: randomizeBackground
                     )
                 case .settings:
-                    SettingsSectionView(manager: manager)
+                    SettingsSectionView(manager: manager, nav: nav)
                 }
 
-                FooterInfoView(manager: manager)
+                FooterInfoView(manager: manager, nav: nav)
             }
             .padding(4)
         }
@@ -130,6 +211,7 @@ struct ContentView: View {
 
 private struct SidebarView: View {
     @Binding var selectedTab: BudsTab
+    @ObservedObject var nav: KeyboardNavController
 
     var body: some View {
         VStack(alignment: .leading, spacing: 10) {
@@ -153,6 +235,7 @@ private struct SidebarView: View {
 
             ForEach(BudsTab.allCases) { tab in
                 let isSelected = selectedTab == tab
+                let focusId = NavFocusID.sidebar(tab)
                 Button {
                     withAnimation(.easeOut(duration: 0.14)) {
                         selectedTab = tab
@@ -177,9 +260,11 @@ private struct SidebarView: View {
                         RoundedRectangle(cornerRadius: 10, style: .continuous)
                             .strokeBorder(isSelected ? BinauralPalette.accentRed.opacity(0.55) : Color.clear, lineWidth: 1)
                     )
+                    .keyboardFocusRing(isFocused: nav.isFocused(focusId), cornerRadius: 10)
                     .contentShape(RoundedRectangle(cornerRadius: 10, style: .continuous))
                 }
                 .buttonStyle(.plain)
+                .id(focusId)
             }
 
             Spacer()
@@ -194,6 +279,7 @@ private struct SidebarView: View {
 
 private struct HeaderCardView: View {
     @ObservedObject var manager: BudsManager
+    @ObservedObject var nav: KeyboardNavController
 
     var body: some View {
         HStack(spacing: 14) {
@@ -238,6 +324,8 @@ private struct HeaderCardView: View {
                     .buttonStyle(.borderedProminent)
                     .tint(BinauralPalette.accentRed)
                     .disabled(manager.isConnecting)
+                    .keyboardFocusRing(isFocused: nav.isFocused(NavFocusID.headerAction), cornerRadius: 8)
+                    .id(NavFocusID.headerAction)
                 }
 
                 if manager.isConnected {
@@ -246,6 +334,8 @@ private struct HeaderCardView: View {
                     }
                     .buttonStyle(.bordered)
                     .tint(.white.opacity(0.75))
+                    .keyboardFocusRing(isFocused: nav.isFocused(NavFocusID.headerAction), cornerRadius: 8)
+                    .id(NavFocusID.headerAction)
                 }
             }
         }
@@ -256,6 +346,8 @@ private struct HeaderCardView: View {
 
 private struct OverviewSectionView: View {
     @ObservedObject var manager: BudsManager
+    @ObservedObject var nav: KeyboardNavController
+    let onSelectTab: (BudsTab) -> Void
 
     var body: some View {
         VStack(alignment: .leading, spacing: 16) {
@@ -281,9 +373,34 @@ private struct OverviewSectionView: View {
                     .foregroundStyle(.white)
 
                 HStack(spacing: 12) {
-                    QuickStatCard(title: "EQ Ativo", value: manager.selectedEq.title, highlight: true)
-                    QuickStatCard(title: "Baixa Latência", value: manager.lowLatencyEnabled ? "Ativada" : "Desativada", highlight: manager.lowLatencyEnabled)
-                    QuickStatCard(title: "Entrada de Áudio", value: manager.currentInputMic, highlight: false)
+                    Button {
+                        onSelectTab(.sound)
+                    } label: {
+                        QuickStatCard(title: "EQ Ativo", value: manager.selectedEq.title, highlight: true)
+                            .keyboardFocusRing(isFocused: nav.isFocused(NavFocusID.overviewEq), cornerRadius: 12)
+                    }
+                    .buttonStyle(.plain)
+                    .id(NavFocusID.overviewEq)
+
+                    Button {
+                        if manager.isConnected {
+                            manager.setLowLatency(!manager.lowLatencyEnabled)
+                        }
+                    } label: {
+                        QuickStatCard(title: "Baixa Latência", value: manager.lowLatencyEnabled ? "Ativada" : "Desativada", highlight: manager.lowLatencyEnabled)
+                            .keyboardFocusRing(isFocused: nav.isFocused(NavFocusID.overviewLatency), cornerRadius: 12)
+                    }
+                    .buttonStyle(.plain)
+                    .id(NavFocusID.overviewLatency)
+
+                    Button {
+                        onSelectTab(.settings)
+                    } label: {
+                        QuickStatCard(title: "Entrada de Áudio", value: manager.currentInputMic, highlight: false)
+                            .keyboardFocusRing(isFocused: nav.isFocused(NavFocusID.overviewMic), cornerRadius: 12)
+                    }
+                    .buttonStyle(.plain)
+                    .id(NavFocusID.overviewMic)
                 }
             }
         }
@@ -294,6 +411,7 @@ private struct OverviewSectionView: View {
 
 private struct EqSectionView: View {
     @ObservedObject var manager: BudsManager
+    @ObservedObject var nav: KeyboardNavController
 
     var body: some View {
         VStack(alignment: .leading, spacing: 10) {
@@ -307,6 +425,7 @@ private struct EqSectionView: View {
             VStack(spacing: 8) {
                 ForEach(EqPreset.allCases) { preset in
                     let isSelected = manager.selectedEq == preset
+                    let focusId = NavFocusID.eq(preset)
                     Button {
                         manager.setEqPreset(preset)
                     } label: {
@@ -334,10 +453,12 @@ private struct EqSectionView: View {
                         .padding(.horizontal, 14)
                         .padding(.vertical, 11)
                         .liquidGlassCard(cornerRadius: 12, isSelected: isSelected)
+                        .keyboardFocusRing(isFocused: nav.isFocused(focusId), cornerRadius: 12)
                         .contentShape(RoundedRectangle(cornerRadius: 12, style: .continuous))
                     }
                     .buttonStyle(.plain)
                     .disabled(!manager.isConnected)
+                    .id(focusId)
                 }
             }
         }
@@ -346,20 +467,36 @@ private struct EqSectionView: View {
 
 private struct GesturesSectionView: View {
     @ObservedObject var manager: BudsManager
+    @ObservedObject var nav: KeyboardNavController
     private let gestureOrder: [GestureType] = [.doubleTap, .tripleTap, .longPress, .singleTap]
 
     var body: some View {
         VStack(alignment: .leading, spacing: 10) {
-            Text("Configuração de Gestos")
-                .font(.headline)
-                .foregroundStyle(.white)
-            Text("Defina ações independentes para o fone esquerdo (E) e direito (D).")
-                .font(.caption)
-                .foregroundStyle(.white.opacity(0.6))
+            HStack {
+                VStack(alignment: .leading, spacing: 2) {
+                    Text("Configuração de Gestos")
+                        .font(.headline)
+                        .foregroundStyle(.white)
+                    Text("Defina ações independentes para o fone esquerdo (E) e direito (D).")
+                        .font(.caption)
+                        .foregroundStyle(.white.opacity(0.6))
+                }
+                Spacer()
+                if nav.editingGesture != nil {
+                    Text("Editando: ↑↓←→ trocar • Enter salvar • Esc cancelar")
+                        .font(.caption2.weight(.medium))
+                        .foregroundStyle(BinauralPalette.accentRed)
+                        .padding(.horizontal, 8)
+                        .padding(.vertical, 4)
+                        .background(Capsule().fill(BinauralPalette.accentRed.opacity(0.18)))
+                }
+            }
 
             VStack(spacing: 10) {
                 ForEach(gestureOrder) { gType in
                     let pair = manager.gestures[gType] ?? (.unassigned, .unassigned)
+                    let leftId = NavFocusID.gesture(gType, isLeft: true)
+                    let rightId = NavFocusID.gesture(gType, isLeft: false)
                     HStack {
                         Text(gType.title)
                             .frame(width: 145, alignment: .leading)
@@ -369,7 +506,7 @@ private struct GesturesSectionView: View {
                         Spacer()
 
                         Picker("E", selection: Binding(
-                            get: { pair.left },
+                            get: { nav.previewAction(for: gType, isLeft: true, fallback: pair.left) },
                             set: { manager.setGesture(gType, isLeft: true, action: $0) }
                         )) {
                             ForEach(GestureAction.allCases) { act in
@@ -378,9 +515,16 @@ private struct GesturesSectionView: View {
                         }
                         .frame(width: 165)
                         .disabled(!manager.isConnected)
+                        .padding(2)
+                        .keyboardFocusRing(
+                            isFocused: nav.isFocused(leftId),
+                            isEditing: nav.isEditing(gType, isLeft: true),
+                            cornerRadius: 8
+                        )
+                        .id(leftId)
 
                         Picker("D", selection: Binding(
-                            get: { pair.right },
+                            get: { nav.previewAction(for: gType, isLeft: false, fallback: pair.right) },
                             set: { manager.setGesture(gType, isLeft: false, action: $0) }
                         )) {
                             ForEach(GestureAction.allCases) { act in
@@ -389,6 +533,13 @@ private struct GesturesSectionView: View {
                         }
                         .frame(width: 165)
                         .disabled(!manager.isConnected)
+                        .padding(2)
+                        .keyboardFocusRing(
+                            isFocused: nav.isFocused(rightId),
+                            isEditing: nav.isEditing(gType, isLeft: false),
+                            cornerRadius: 8
+                        )
+                        .id(rightId)
                     }
                     .padding(.horizontal, 14)
                     .padding(.vertical, 10)
@@ -409,6 +560,8 @@ private struct AtmosphereSectionView: View {
     @Binding var activeBgCategoryTab: BinauralBgCategory
     @Binding var bgSearchQuery: String
     @Binding var cycleTrigger: Int
+    @ObservedObject var nav: KeyboardNavController
+    var isSearchFieldFocused: FocusState<Bool>.Binding
     let onAdvance: () -> Void
     let onRandomize: () -> Void
 
@@ -430,12 +583,16 @@ private struct AtmosphereSectionView: View {
                     }
                     .buttonStyle(.bordered)
                     .tint(.white.opacity(0.8))
+                    .keyboardFocusRing(isFocused: nav.isFocused(NavFocusID.bgAdvance), cornerRadius: 8)
+                    .id(NavFocusID.bgAdvance)
 
                     Button(action: onRandomize) {
                         Label("Sortear Agora", systemImage: "shuffle")
                     }
                     .buttonStyle(.borderedProminent)
                     .tint(BinauralPalette.accentRed)
+                    .keyboardFocusRing(isFocused: nav.isFocused(NavFocusID.bgRandomize), cornerRadius: 8)
+                    .id(NavFocusID.bgRandomize)
                 }
             }
 
@@ -443,13 +600,16 @@ private struct AtmosphereSectionView: View {
                 backgroundId: $backgroundId,
                 activeBgCategoryTab: $activeBgCategoryTab,
                 bgSearchQuery: $bgSearchQuery,
-                cycleTrigger: $cycleTrigger
+                cycleTrigger: $cycleTrigger,
+                nav: nav,
+                isSearchFieldFocused: isSearchFieldFocused
             )
 
             AtmosphereSlidersCard(
                 bgBlur: $bgBlur,
                 bgDim: $bgDim,
-                bgSpeedSec: $bgSpeedSec
+                bgSpeedSec: $bgSpeedSec,
+                nav: nav
             )
         }
     }
@@ -460,6 +620,8 @@ private struct AtmosphereGridView: View {
     @Binding var activeBgCategoryTab: BinauralBgCategory
     @Binding var bgSearchQuery: String
     @Binding var cycleTrigger: Int
+    @ObservedObject var nav: KeyboardNavController
+    var isSearchFieldFocused: FocusState<Bool>.Binding
 
     private static let categoryCounts: [BinauralBgCategory: Int] = {
         Dictionary(uniqueKeysWithValues: BinauralBgCategory.allCases.map { ($0, BinauralBackgroundCatalog.items(in: $0).count) })
@@ -488,6 +650,7 @@ private struct AtmosphereGridView: View {
                 ForEach(BinauralBgCategory.allCases) { cat in
                     let isSelected = activeBgCategoryTab == cat && !hasQuery
                     let count = Self.categoryCounts[cat] ?? 0
+                    let focusId = NavFocusID.bgTab(cat)
                     Button {
                         bgSearchQuery = ""
                         activeBgCategoryTab = cat
@@ -507,8 +670,10 @@ private struct AtmosphereGridView: View {
                         .padding(.horizontal, 12)
                         .padding(.vertical, 7)
                         .liquidGlassCard(cornerRadius: 10, isSelected: isSelected)
+                        .keyboardFocusRing(isFocused: nav.isFocused(focusId), cornerRadius: 10)
                     }
                     .buttonStyle(.plain)
+                    .id(focusId)
                 }
 
                 Spacer()
@@ -522,6 +687,7 @@ private struct AtmosphereGridView: View {
                         .font(.subheadline)
                         .foregroundStyle(.white)
                         .frame(width: 175)
+                        .focused(isSearchFieldFocused)
                     if !bgSearchQuery.isEmpty {
                         Button {
                             bgSearchQuery = ""
@@ -531,11 +697,15 @@ private struct AtmosphereGridView: View {
                                 .foregroundStyle(.white.opacity(0.55))
                         }
                         .buttonStyle(.plain)
+                        .keyboardFocusRing(isFocused: nav.isFocused(NavFocusID.bgClear), cornerRadius: 8)
+                        .id(NavFocusID.bgClear)
                     }
                 }
                 .padding(.horizontal, 10)
                 .padding(.vertical, 7)
                 .liquidGlassCard(cornerRadius: 10)
+                .keyboardFocusRing(isFocused: nav.isFocused(NavFocusID.bgSearch), cornerRadius: 10)
+                .id(NavFocusID.bgSearch)
             }
 
             if items.isEmpty {
@@ -554,10 +724,17 @@ private struct AtmosphereGridView: View {
                 LazyVGrid(columns: Self.gridColumns, spacing: 10) {
                     ForEach(items) { item in
                         let isSelected = (backgroundId == item.id) || (backgroundId == "acidsquares" && item.id == "ancidsquares")
-                        AtmosphereItemCard(item: item, isSelected: isSelected) {
+                        let focusId = NavFocusID.bgItem(item.id)
+                        AtmosphereItemCard(
+                            item: item,
+                            isSelected: isSelected,
+                            isFocused: nav.isFocused(focusId)
+                        ) {
                             backgroundId = item.id
                             cycleTrigger += 1
                         }
+                        .navFrame(focusId)
+                        .id(focusId)
                     }
                 }
             }
@@ -568,6 +745,7 @@ private struct AtmosphereGridView: View {
 private struct AtmosphereItemCard: View {
     let item: BinauralBackgroundItem
     let isSelected: Bool
+    var isFocused: Bool = false
     let action: () -> Void
 
     var body: some View {
@@ -593,6 +771,7 @@ private struct AtmosphereItemCard: View {
             .padding(.horizontal, 11)
             .padding(.vertical, 9)
             .liquidGlassCard(cornerRadius: 12, isSelected: isSelected)
+            .keyboardFocusRing(isFocused: isFocused, cornerRadius: 12)
             .contentShape(RoundedRectangle(cornerRadius: 12, style: .continuous))
         }
         .buttonStyle(.plain)
@@ -603,6 +782,7 @@ private struct AtmosphereSlidersCard: View {
     @Binding var bgBlur: Double
     @Binding var bgDim: Double
     @Binding var bgSpeedSec: Double
+    @ObservedObject var nav: KeyboardNavController
 
     var body: some View {
         VStack(spacing: 12) {
@@ -612,8 +792,10 @@ private struct AtmosphereSlidersCard: View {
                 valueText: "\(Int(bgBlur.rounded())) px",
                 value: $bgBlur,
                 range: 0...25,
-                step: 1
+                step: 1,
+                isFocused: nav.isFocused(NavFocusID.bgSliderBlur)
             )
+            .id(NavFocusID.bgSliderBlur)
             Divider().overlay(Color.white.opacity(0.08))
             AtmosphereSliderRow(
                 title: "Escurecimento",
@@ -621,8 +803,10 @@ private struct AtmosphereSlidersCard: View {
                 valueText: "\(Int(bgDim.rounded()))%",
                 value: $bgDim,
                 range: 0...90,
-                step: 1
+                step: 1,
+                isFocused: nav.isFocused(NavFocusID.bgSliderDim)
             )
+            .id(NavFocusID.bgSliderDim)
             Divider().overlay(Color.white.opacity(0.08))
             AtmosphereSliderRow(
                 title: "Rotação Automática",
@@ -630,8 +814,10 @@ private struct AtmosphereSlidersCard: View {
                 valueText: "\(Int(bgSpeedSec.rounded()))s",
                 value: $bgSpeedSec,
                 range: 5...200,
-                step: 1
+                step: 1,
+                isFocused: nav.isFocused(NavFocusID.bgSliderSpeed)
             )
+            .id(NavFocusID.bgSliderSpeed)
         }
         .padding(14)
         .liquidGlassPanel(cornerRadius: 14)
@@ -642,6 +828,7 @@ private struct AtmosphereSlidersCard: View {
 
 private struct SettingsSectionView: View {
     @ObservedObject var manager: BudsManager
+    @ObservedObject var nav: KeyboardNavController
 
     var body: some View {
         VStack(alignment: .leading, spacing: 16) {
@@ -667,6 +854,8 @@ private struct SettingsSectionView: View {
                     .tint(BinauralPalette.accentRed)
                     .disabled(!manager.isConnected)
                     .padding(14)
+                    .keyboardFocusRing(isFocused: nav.isFocused(NavFocusID.settingsLatency), cornerRadius: 12)
+                    .id(NavFocusID.settingsLatency)
 
                     Divider().overlay(Color.white.opacity(0.1))
 
@@ -682,6 +871,8 @@ private struct SettingsSectionView: View {
                     }
                     .tint(BinauralPalette.accentRed)
                     .padding(14)
+                    .keyboardFocusRing(isFocused: nav.isFocused(NavFocusID.settingsHdAudio), cornerRadius: 12)
+                    .id(NavFocusID.settingsHdAudio)
                 }
                 .liquidGlassPanel(cornerRadius: 14)
             }
@@ -713,6 +904,7 @@ private struct SettingsSectionView: View {
 
 private struct FooterInfoView: View {
     @ObservedObject var manager: BudsManager
+    @ObservedObject var nav: KeyboardNavController
 
     var body: some View {
         HStack {
@@ -720,7 +912,13 @@ private struct FooterInfoView: View {
                 .font(.caption)
                 .foregroundStyle(.white.opacity(0.5))
             Spacer()
-            if !manager.lastLog.isEmpty {
+            if nav.isActive {
+                Text(nav.editingGesture != nil
+                     ? "↑↓←→ escolher  •  Enter salvar  •  Esc cancelar"
+                     : "↑↓←→ navegar  •  Enter confirmar  •  Esc voltar")
+                    .font(.caption2)
+                    .foregroundStyle(.white.opacity(0.52))
+            } else if !manager.lastLog.isEmpty {
                 Text(manager.lastLog)
                     .font(.caption)
                     .foregroundStyle(BinauralPalette.accentRed.opacity(0.9))
@@ -818,6 +1016,7 @@ private struct AtmosphereSliderRow: View {
     @Binding var value: Double
     let range: ClosedRange<Double>
     let step: Double
+    var isFocused: Bool = false
 
     var body: some View {
         VStack(alignment: .leading, spacing: 6) {
@@ -833,5 +1032,8 @@ private struct AtmosphereSliderRow: View {
             Slider(value: $value, in: range, step: step)
                 .tint(BinauralPalette.accentRed)
         }
+        .padding(.horizontal, 6)
+        .padding(.vertical, 4)
+        .keyboardFocusRing(isFocused: isFocused, cornerRadius: 10)
     }
 }

@@ -24,6 +24,7 @@ Aplicativo nativo para **macOS 14+** em **SwiftUI**, **IOBluetooth**, **CoreAudi
 - **Mapeamento Independente de Gestos (`0x0002`)**: configuração separada por lado (E/D) para `Toque duplo`, `Toque triplo`, `Manter pressionado` e `Toque único`.
 - **Baixa Latência / Modo Jogo (`0x002F`)**: ativação e consulta de sincronia de baixa latência no chip.
 - **Proteção Áudio HD (`AudioGuard`)**: trava automaticamente a entrada padrão do macOS no microfone integrado (`BuiltIn` / `MacBook`) via CoreAudio para impedir a queda do codec Bluetooth A2DP estéreo para HFP 16 kHz mono.
+- **Navegação por Teclado Estilo Binaural Pro (`KeyboardNavigation`)**: setinhas (`↑ ↓ ← →`) com navegação espacial 2D na grade de Backgrounds, `Tab` (Sidebar ↔ Detalhes), `Enter` contextual (incl. edição inline de gestos com 1 único envio RCSP), `Esc` hierárquico (cancelar edição → limpar busca → voltar à Sidebar → `Visão Geral`), `Shift + ←/→` (`5×`) em sliders e anel `.keyboardFocusRing`.
 - **MenuBarExtra Integrado**: exibição contínua da menor bateria na barra de menus do macOS com troca rápida de EQ, Baixa Latência e sincronização.
 - **Atmosfera Visual Completa (Binaural Pro)**: 38 opções na aba Shaders (`galaxybits` rotativo + 37 shaders individuais), 5 galerias fotográficas locais (66 imagens em bundle) e 3 modos especiais, com controles ao vivo de **Desfoque (0–25 px)**, **Escurecimento (0–90%)** e **Rotação Automática (5–200 s)**.
 
@@ -58,7 +59,8 @@ RedmiBudsMac/
 ├── Sources/RedmiBudsMac/
 │   ├── RedmiBudsMacApp.swift                      # Entrypoint (@main), Window única e MenuBarExtra
 │   ├── ContentView.swift                          # Shell principal, Sidebar, 5 abas e cards Liquid Glass
-│   ├── GlassTheme.swift                           # Paleta BinauralPalette e modifier .liquidGlassCard
+│   ├── KeyboardNavigation.swift                   # Navegação espacial por setinhas, Tab, Enter e Esc (estilo Binaural Pro)
+│   ├── GlassTheme.swift                           # Paleta BinauralPalette, .liquidGlassCard e .keyboardFocusRing
 │   ├── BudsManager.swift                          # Gerenciador Bluetooth SPP/RFCOMM e estado reativo
 │   ├── RCSPProtocol.swift                         # Codec de frames FE DC BA, enums e RcspStreamParser
 │   ├── AudioGuard.swift                           # Proteção CoreAudio contra fallback HFP 16 kHz
